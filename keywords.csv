@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Piers Morgan',en,unknown,#111111,#111111,3,0.516851323533
 'Justin Gaethje',en,unknown,#111111,#111111,3,0.499290911822
 'Merab Dvalishvili',en,unknown,#111111,#111111,3,0.499236040741
 'Joe Rogan',en,unknown,#111111,#111111,3,0.498927244671
@@ -126,6 +125,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Carlos Prates',en,unknown,#111111,#111111,3,0.480258252617
 'John Fetterman',en,USA,#18e8e8,#18e8e8,3,0.480253675739
 'Prince Andrew',en,UK,#e838e8,#e838e8,3,0.480166233077
+'Donald Trump',en,USA,#18e8e8,#18e8e8,3,0.480036578557
 'Alexandria Ocasio-Cortez',en,unknown,#111111,#111111,3,0.480023663177
 'David Lowery',en,unknown,#111111,#111111,1,0.479944310799
 'Laura Loomer',en,USA,#18e8e8,#18e8e8,3,0.479919298952
@@ -142,7 +142,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Renee Good',en,unknown,#111111,#111111,3,0.478581676762
 'Tom Cotton',en,unknown,#111111,#111111,3,0.478562781825
 'Pete Hegseth',en,USA,#18e8e8,#18e8e8,3,0.478455395798
-'Donald Trump',en,USA,#18e8e8,#18e8e8,3,0.478000929196
 'Jill Biden',en,USA,#18e8e8,#18e8e8,3,0.477944770446
 'Eddie Hearn',en,UK,#e838e8,#e838e8,3,0.477859788827
 'Craig Melvin',en,unknown,#111111,#111111,3,0.477836344127
@@ -195,6 +194,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Alejandro González Iñárritu',en,unknown,#111111,#111111,3,0.469824925592
 'Michaela Coel',en,unknown,#111111,#111111,3,0.469717329327
 'John Lennon',en,unknown,#111111,#111111,3,0.469713542748
+'Bill Maher',en,unknown,#111111,#111111,3,0.469661809526
 'JD Vance',en,USA,#18e8e8,#18e8e8,3,0.469559768199
 'Larry Summers',en,unknown,#111111,#111111,3,0.469529381087
 'Javier Milei',en,Argentinien,#bb11cc,#bb11cc,3,0.469488121367
@@ -213,7 +213,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Dillon Danis',en,unknown,#111111,#111111,3,0.468314644927
 'Elisha Ellison',en,unknown,#111111,#111111,1,0.467702012703
 'Greta Thunberg',en,Schweden,#77ff55,#77ff55,2,0.467593976544
-'Bill Maher',en,unknown,#111111,#111111,3,0.467563939058
 'Dolly Parton',en,unknown,#111111,#111111,2,0.467256004937
 'Peter Howitt',en,USA,#18e8e8,#18e8e8,3,0.466940499337
 'Larry David',en,unknown,#111111,#111111,3,0.466898537555
@@ -251,6 +250,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Angelina Jolie',en,USA,#18e8e8,#18e8e8,3,0.462738081833
 'Bernie Sanders',en,USA,#18e8e8,#18e8e8,3,0.462711353023
 'Virginia Giuffre',en,USA,#18e8e8,#18e8e8,3,0.462613486169
+'Piers Morgan',en,unknown,#111111,#111111,3,0.462458158185
 'Benedict XVI',en,Vatikan,#58b8e8,#58b8e8,3,0.462447909845
 'Ben Affleck',en,USA,#18e8e8,#18e8e8,3,0.462425275631
 'Jason Kelce',en,USA,#18e8e8,#18e8e8,3,0.462409739509
@@ -952,7 +952,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Benjamin Netanyahu',en,Israel,#22bb33,#22bb33,3,0.276069163757
 'Boris Pistorius',en,Deutschland,#1818e8,#1818e8,3,0.273789439212
 'Boris Palmer',en,Deutschland,#1818e8,#1818e8,2,0.273319336059
-'Barack Obama',en,USA,#18e8e8,#18e8e8,3,0.271728765827
+'Barack Obama',en,USA,#18e8e8,#18e8e8,3,0.272782994552
 'Willy Brandt',en,Deutschland,#1818e8,#1818e8,1,0.271346270029
 'Shahzada Dawood',en,Pakistan,#ff33bb,#ff33bb,1,0.270866658674
 'Hilda Nakabuye',en,Uganda,#ffbb33,#ffbb33,1,0.270660240625
