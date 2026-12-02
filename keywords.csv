@@ -1,16 +1,16 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Kayla Harrison',en,unknown,#111111,#111111,2,0.603370661233
+'Kayla Harrison',en,unknown,#111111,#111111,3,0.653607377048
 'Jean Silva',en,unknown,#111111,#111111,2,0.602930946487
-'Dana White',en,USA,#18e8e8,#18e8e8,3,0.523967431159
+'Dana White',en,USA,#18e8e8,#18e8e8,3,0.525142546633
 'Teddy Riner',en,unknown,#111111,#111111,2,0.509970087978
 'Robert Pattinson',en,unknown,#111111,#111111,2,0.507868630233
 'Ian Machado Garry',en,unknown,#111111,#111111,3,0.501207530965
+'Josh Hokit',en,unknown,#111111,#111111,3,0.500832970334
 'Merab Dvalishvili',en,unknown,#111111,#111111,3,0.499873550709
 'Joe Rogan',en,unknown,#111111,#111111,3,0.498927244671
 'Jimmy Kimmel',en,USA,#18e8e8,#18e8e8,3,0.497567021085
 'Daniel Cormier',en,unknown,#111111,#111111,2,0.497241967036
 'Todd Blanche',en,unknown,#111111,#111111,3,0.497136465414
-'Josh Hokit',en,unknown,#111111,#111111,3,0.497000297401
 'Jake Paul',en,USA,#18e8e8,#18e8e8,3,0.496994641204
 'Ilia Topuria',en,unknown,#111111,#111111,3,0.496778228811
 'Philippe Brun',en,unknown,#111111,#111111,2,0.496400140450
@@ -29,6 +29,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Gable Steveson',en,unknown,#111111,#111111,3,0.493752930588
 'Leslie Wexner',en,unknown,#111111,#111111,3,0.493684192233
 'Christian Bale',en,unknown,#111111,#111111,3,0.493379731078
+'Donald Trump',en,USA,#18e8e8,#18e8e8,3,0.493300277227
 'Mark Levin',en,unknown,#111111,#111111,3,0.493160161250
 'Rob Reiner',en,unknown,#111111,#111111,3,0.493068732681
 'Andy Burnham',en,unknown,#111111,#111111,3,0.493030921332
@@ -38,7 +39,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Elie Favrot',en,unknown,#111111,#111111,2,0.492179725153
 'Anthony ',en,Australien,#99aa33,#99aa33,3,0.492077145983
 'Kaitlan Collins',en,unknown,#111111,#111111,3,0.492073543531
-'Donald Trump',en,USA,#18e8e8,#18e8e8,3,0.491997637883
 'Delcy Rodríguez',en,unknown,#111111,#111111,3,0.491854771914
 'King Charles III',en,UK,#e838e8,#e838e8,3,0.491811760084
 'Diane Keaton',en,unknown,#111111,#111111,2,0.491767756973
@@ -103,6 +103,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Rosie O’Donnell',en,unknown,#111111,#111111,3,0.483799495198
 'Erika Kirk',en,USA,#18e8e8,#18e8e8,3,0.483766720153
 'Marine Tondelier',en,unknown,#111111,#111111,2,0.483508883007
+'Ciryl Gane',en,unknown,#111111,#111111,2,0.483498094246
 'Casey Wasserman',en,unknown,#111111,#111111,3,0.483413558259
 'Peter Mandelson',en,unknown,#111111,#111111,3,0.483340002952
 'Sebastien Lecornu',en,Frankreich,#e8e808,#e8e808,2,0.482789090698
@@ -130,7 +131,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Carlos Prates',en,unknown,#111111,#111111,3,0.480258252617
 'John Fetterman',en,USA,#18e8e8,#18e8e8,3,0.480253675739
 'Prince Andrew',en,UK,#e838e8,#e838e8,3,0.480166233077
-'Ciryl Gane',en,unknown,#111111,#111111,2,0.480133279943
 'Alexandria Ocasio-Cortez',en,unknown,#111111,#111111,3,0.480023663177
 'David Lowery',en,unknown,#111111,#111111,1,0.479944310799
 'Laura Loomer',en,USA,#18e8e8,#18e8e8,3,0.479919298952
