@@ -1,7 +1,7 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Jean Silva',en,unknown,#111111,#111111,2,0.563841934514
 'Kayla Harrison',en,unknown,#111111,#111111,3,0.560371070491
 'Dana White',en,USA,#18e8e8,#18e8e8,3,0.525142546633
+'Jean Silva',en,unknown,#111111,#111111,2,0.516034471155
 'Teddy Riner',en,unknown,#111111,#111111,2,0.509970087978
 'Robert Pattinson',en,unknown,#111111,#111111,2,0.507868630233
 'Josh Hokit',en,unknown,#111111,#111111,3,0.501467289640
@@ -83,11 +83,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Jim Himes',en,unknown,#111111,#111111,3,0.486188023248
 'Andrew Mountbatten-Windsor',en,unknown,#111111,#111111,3,0.486174034869
 'Salahdine Parnasse',en,unknown,#111111,#111111,3,0.485874754394
+'Charles Oliveira',en,unknown,#111111,#111111,3,0.485728167868
 'Movsar Evloev',en,unknown,#111111,#111111,3,0.485667715801
 'Alex Pretti',en,unknown,#111111,#111111,3,0.485590182211
 'Jeffrey Epstein',en,USA,#18e8e8,#18e8e8,3,0.485517334083
 'Tom Cruise',en,unknown,#111111,#111111,3,0.485475073904
-'Charles Oliveira',en,unknown,#111111,#111111,3,0.485062349087
 'Chappell Roan',en,unknown,#111111,#111111,3,0.484949780014
 'Natalie Harp',en,unknown,#111111,#111111,3,0.484701381114
 'Romy Reiner',en,unknown,#111111,#111111,2,0.484504126457
@@ -266,6 +266,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Herb Dean',en,unknown,#111111,#111111,2,0.461739232805
 'Scooter Braun',en,unknown,#111111,#111111,3,0.461563922751
 'James Van Der Beek',en,unknown,#111111,#111111,3,0.461462107813
+'Diego Lopes',en,unknown,#111111,#111111,3,0.461185660319
 'Nick Bilton',en,unknown,#111111,#111111,3,0.461159612606
 'Peter Magyar',en,Ungarn,#33aa99,#33aa99,3,0.460984462736
 'Bronny James',en,USA,#18e8e8,#18e8e8,3,0.460857754997
@@ -282,7 +283,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Pierce Brosnan',en,unknown,#111111,#111111,3,0.459227424010
 'HBO Max',en,unknown,#111111,#111111,3,0.459155959969
 'My Sister',en,unknown,#111111,#111111,3,0.459081469561
-'Diego Lopes',en,unknown,#111111,#111111,3,0.459037101988
 'Bill Clinton',en,USA,#18e8e8,#18e8e8,3,0.459006654953
 'Martha MacCallum',en,USA,#18e8e8,#18e8e8,3,0.458935193436
 'Noël Barrot',en,unknown,#111111,#111111,2,0.458855304882
@@ -309,10 +309,10 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Chris Nanos',en,unknown,#111111,#111111,3,0.454469198708
 'Mo Lewis',en,USA,#18e8e8,#18e8e8,3,0.454334374922
 'Charles Spencer',en,unknown,#111111,#111111,3,0.454303138892
+'Jorge Masvidal',en,unknown,#111111,#111111,1,0.453625087512
 'Scott Pelley',en,unknown,#111111,#111111,3,0.453543593906
 'Vladimir Putin',en,Russland,#e81818,#e81818,3,0.453396943837
 'Andrew Mountbatten Windsor',en,unknown,#111111,#111111,2,0.453393895690
-'Jorge Masvidal',en,unknown,#111111,#111111,1,0.452895323970
 'Daniel Siad',en,unknown,#111111,#111111,2,0.452559345937
 'Rashida Tlaib',en,unknown,#111111,#111111,3,0.452429830054
 'David Beckham',en,UK,#e838e8,#e838e8,2,0.452358359172
@@ -403,6 +403,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Monique Barbut',en,unknown,#111111,#111111,2,0.440320911955
 'Lil Yachty',en,USA,#18e8e8,#18e8e8,2,0.440164089099
 'Prince Harry',en,UK,#e838e8,#e838e8,3,0.440075266240
+'Alexander Volkanovski',en,unknown,#111111,#111111,3,0.440067106706
 'Loai Abushaar',en,unknown,#111111,#111111,1,0.440064045308
 'Chelsea Handler',en,USA,#18e8e8,#18e8e8,3,0.439865512574
 'Britney Spears',en,USA,#18e8e8,#18e8e8,3,0.439849052094
@@ -412,7 +413,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Nicolas Cage',en,unknown,#111111,#111111,3,0.439147312485
 'Shimon Sakaguchi',en,Japan,#aa9933,#aa9933,2,0.439002607419
 'Selena Gomez',en,USA,#18e8e8,#18e8e8,3,0.438857785323
-'Alexander Volkanovski',en,unknown,#111111,#111111,3,0.438552576865
 'James Comer',en,USA,#18e8e8,#18e8e8,3,0.438497313961
 'Deborah Birx',en,unknown,#111111,#111111,1,0.438427123541
 'Meryl Streep',en,USA,#18e8e8,#18e8e8,3,0.437851140986
