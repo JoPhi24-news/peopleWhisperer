@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Jean Silva',en,unknown,#111111,#111111,2,0.516034471155
 'Dana White',en,USA,#18e8e8,#18e8e8,3,0.512905137919
 'Teddy Riner',en,unknown,#111111,#111111,2,0.509970087978
 'Robert Pattinson',en,unknown,#111111,#111111,2,0.507868630233
@@ -405,6 +404,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Prince Harry',en,UK,#e838e8,#e838e8,3,0.440075266240
 'Alexander Volkanovski',en,unknown,#111111,#111111,3,0.440067106706
 'Loai Abushaar',en,unknown,#111111,#111111,1,0.440064045308
+'Jean Silva',en,unknown,#111111,#111111,2,0.439979930482
 'Chelsea Handler',en,USA,#18e8e8,#18e8e8,3,0.439865512574
 'Britney Spears',en,USA,#18e8e8,#18e8e8,3,0.439849052094
 'Phoebe Bridgers',en,USA,#18e8e8,#18e8e8,3,0.439710492123
