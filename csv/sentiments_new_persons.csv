@@ -1,493 +1,379 @@
 ,phrase,label,sentiment,subjectivity,language,count
-Kayla Harrison,Kayla Harrison,PERSON,0.30023809523809525,0.4002248677248677,en,12
-Jean Silva,Jean Silva,PERSON,0.22621212121212123,0.3512626262626263,en,10
-Jose Aldo,Jose Aldo,PERSON,0.023611111111111114,0.1625,en,9
-Robbie Lawler,Robbie Lawler,PERSON,0.1688552188552189,0.1925925925925926,en,9
-Kevin Vallejos,Kevin Vallejos,PERSON,0.3162962962962963,0.3429629629629629,en,9
+Amanda Nunes,Amanda Nunes,PERSON,0.13687204209931483,0.2861000881834216,en,66
+Kevin Vallejos,Kevin Vallejos,PERSON,0.2320833333333333,0.3142708333333333,en,16
+Navajo Stirling,Navajo Stirling,PERSON,0.11689078282828284,0.3231313131313131,en,16
+Yaroslav Amosov,Yaroslav Amosov,PERSON,0.04316239316239316,0.3538461538461538,en,13
 Israel Adesanya,Israel Adesanya,PERSON,0.011111111111111112,0.022222222222222223,en,9
-Yaroslav Amosov,Yaroslav Amosov,PERSON,-0.015277777777777776,0.09027777777777779,en,8
-Navajo Stirling,Navajo Stirling,PERSON,0.1255871212121212,0.31890151515151516,en,8
+Robbie Lawler,Robbie Lawler,PERSON,0.1688552188552189,0.1925925925925926,en,9
+Jose Aldo,Jose Aldo,PERSON,0.0015625000000000014,0.1078125,en,8
+Jiri Prochazka,Jiri Prochazka,PERSON,0.14537878787878789,0.2928598484848485,en,8
+Jensen Huang,Jensen Huang,PERSON,-0.03492063492063492,0.09206349206349207,en,7
 Joe Pyfer,Joe Pyfer,PERSON,0.019047619047619042,0.23809523809523808,en,7
-Jiri Prochazka,Jiri Prochazka,PERSON,0.14924242424242423,0.2958874458874459,en,7
-Leroy Duncan,Leroy Duncan,PERSON,0.05185185185185184,0.2698148148148148,en,6
-Ben Askren,Ben Askren,PERSON,0.3333333333333333,0.6666666666666666,en,6
 Chris Weidman,Chris Weidman,PERSON,-0.07222222222222223,0.4555555555555555,en,6
+Leroy Duncan,Leroy Duncan,PERSON,0.05185185185185184,0.2698148148148148,en,6
+Jai Opetaia,Jai Opetaia,PERSON,-0.004629629629629632,0.10740740740740741,en,6
 Eric Deters,Eric Deters,PERSON,-0.08333333333333333,0.26666666666666666,en,6
-Phil Collins,Phil Collins,PERSON,0.125,0.3,en,6
-Tina Brown,Tina Brown,PERSON,-0.09166666666666667,0.28750000000000003,en,6
-Jordan Burroughs,Jordan Burroughs,PERSON,0.07738095238095238,0.16666666666666666,en,6
+Zuffa Boxing,Zuffa Boxing,PERSON,0.12569444444444444,0.20486111111111108,en,6
+Ben Askren,Ben Askren,PERSON,0.3333333333333333,0.6666666666666666,en,6
 Aung San Suu Kyi,Aung San Suu Kyi,PERSON,0.03333333333333333,0.16666666666666666,en,6
-Manel Kape,Manel Kape,PERSON,0.0,0.08,en,5
-Amanda Nunes,Amanda Nunes,PERSON,0.40152380952380956,0.3781587301587302,en,5
+Jordan Burroughs,Jordan Burroughs,PERSON,0.07738095238095238,0.16666666666666666,en,6
+Mike Waltz,Mike Waltz,PERSON,0.0,0.0,en,6
+Steve Garcia,Steve Garcia,PERSON,0.065,0.06,en,5
+Deontay Wilder,Deontay Wilder,PERSON,0.025,0.175,en,5
 Christian Lee,Christian Lee,PERSON,0.1,0.2791666666666667,en,5
-Renato Moicano,Renato Moicano,PERSON,0.24555555555555553,0.3755555555555556,en,5
-Shara Magomedov,Shara Magomedov,PERSON,0.07777777777777777,0.1222222222222222,en,5
-Nate Diaz,Nate Diaz,PERSON,0.09,0.12333333333333334,en,5
 Marlon Moraes,Marlon Moraes,PERSON,0.0,0.06666666666666667,en,5
-Ryan Garcia,Ryan Garcia,PERSON,0.11916666666666667,0.2733333333333333,en,5
-Floyd Mayweather,Floyd Mayweather,PERSON,0.12333333333333334,0.22333333333333333,en,5
-Aaron Pico,Aaron Pico,PERSON,0.025000000000000005,0.09583333333333333,en,4
-Jon Gruden,Jon Gruden,PERSON,0.12951388888888887,0.32777777777777783,en,4
-Bruce Buffer,Bruce Buffer,PERSON,0.18886363636363634,0.2753787878787879,en,4
+Nate Diaz,Nate Diaz,PERSON,0.09,0.12333333333333334,en,5
+Paul Felder,Paul Felder,PERSON,0.07904761904761905,0.1468253968253968,en,5
+Shara Magomedov,Shara Magomedov,PERSON,0.07777777777777777,0.1222222222222222,en,5
+Manel Kape,Manel Kape,PERSON,0.0,0.08,en,5
 Susie Wiles,Susie Wiles,PERSON,0.08333333333333334,0.21250000000000002,en,4
+Chael Sonnen,Chael Sonnen,PERSON,0.06809523809523811,0.26190476190476186,en,4
 Alexander Volkov,Alexander Volkov,PERSON,0.29464285714285715,0.45446428571428565,en,4
-Dominick Cruz,Dominick Cruz,PERSON,-0.1642857142857143,0.3982142857142857,en,4
-Fedor Emelianenko,Fedor Emelianenko,PERSON,-0.029166666666666664,0.19583333333333333,en,4
-Ariel Helwani,Ariel Helwani,PERSON,0.03527462121212121,0.2578125,en,4
-Stipe Miocic,Stipe Miocic,PERSON,0.20571428571428574,0.16095238095238096,en,4
-Lady Kitty Spencer,Lady Kitty Spencer,PERSON,0.10277777777777777,0.2097222222222222,en,4
-Aline Pereira,Aline Pereira,PERSON,0.0,0.0,en,4
 Francois Arnaud,Francois Arnaud,PERSON,0.125,0.375,en,4
-Haitham bin Tariq,Haitham bin Tariq,PERSON,0.125,0.16666666666666666,en,4
-Paul Felder,Paul Felder,PERSON,0.041666666666666664,0.08333333333333333,en,4
-Mandy Patinkin,Mandy Patinkin,PERSON,0.35,0.35,en,4
+Fedor Emelianenko,Fedor Emelianenko,PERSON,-0.029166666666666664,0.19583333333333333,en,4
+Stipe Miocic,Stipe Miocic,PERSON,0.20571428571428574,0.16095238095238096,en,4
+Aaron Pico,Aaron Pico,PERSON,0.025000000000000005,0.09583333333333333,en,4
 Joe Hendry,Joe Hendry,PERSON,0.05625,0.06666666666666667,en,4
-Sal Everett,Sal Everett,PERSON,-0.05000000000000001,0.08333333333333334,en,4
-Robert Pattinson,Robert Pattinson,PERSON,-0.0047348484848484945,0.3626893939393939,en,4
-Arynne Wexler,Arynne Wexler,PERSON,-0.06063762626262628,0.3883838383838384,en,4
-Saba Lazishvili,Saba Lazishvili,PERSON,0.184375,0.359375,en,4
-Colman Domingo,Colman Domingo,PERSON,0.0,0.046875,en,4
-Dricus du Plessis,Dricus du Plessis,PERSON,0.13819444444444443,0.3491319444444444,en,4
-Zuffa Boxing,Zuffa Boxing,PERSON,0.08020833333333334,0.12395833333333334,en,4
-Steve Garcia,Steve Garcia,PERSON,0.03125,0.049999999999999996,en,4
+Ariel Helwani,Ariel Helwani,PERSON,0.03527462121212121,0.2578125,en,4
+Aline Pereira,Aline Pereira,PERSON,0.0,0.0,en,4
+Yair Rodriguez,Yair Rodriguez,PERSON,0.08125,0.075,en,4
 Jennifer Welch,Jennifer Welch,PERSON,-0.3821428571428572,0.7285714285714285,en,4
-Justin Baldoni,Justin Baldoni,PERSON,0.07575757575757575,0.3506734006734007,en,3
-OG Anunoby,OG Anunoby,PERSON,0.19065656565656566,0.3373737373737374,en,3
-Ariana Grande,Ariana Grande,PERSON,0.0,0.13333333333333333,en,3
-Jane Doe,Jane Doe,PERSON,0.325,0.5833333333333334,en,3
+Haitham bin Tariq,Haitham bin Tariq,PERSON,0.125,0.16666666666666666,en,4
+Dominick Cruz,Dominick Cruz,PERSON,-0.1642857142857143,0.3982142857142857,en,4
+Michael Waltz,Michael Waltz,PERSON,-0.024999999999999998,0.18333333333333335,en,4
+Saba Lazishvili,Saba Lazishvili,PERSON,0.184375,0.359375,en,4
+Pete Rose,Pete Rose,PERSON,0.37083333333333335,0.6749999999999999,en,4
+Mandy Patinkin,Mandy Patinkin,PERSON,0.35,0.35,en,4
+Bruce Buffer,Bruce Buffer,PERSON,0.18886363636363634,0.2753787878787879,en,4
+Ronda Rousey,Ronda Rousey,PERSON,0.2138888888888889,0.3548611111111111,en,4
+Arynne Wexler,Arynne Wexler,PERSON,-0.06063762626262628,0.3883838383838384,en,4
+Colman Domingo,Colman Domingo,PERSON,0.0,0.046875,en,4
+Bettina Anderson,Bettina Anderson,PERSON,0.09696969696969697,0.39545454545454545,en,3
 Alan Dye,Alan Dye,PERSON,0.23611111111111113,0.34722222222222227,en,3
-Zoë Kravitz,Zoë Kravitz,PERSON,0.005555555555555556,0.48055555555555557,en,3
-Sam Newman,Sam Newman,PERSON,0.16666666666666666,0.3333333333333333,en,3
-Tate McRae,Tate McRae,PERSON,0.22294372294372297,0.462987012987013,en,3
-Baisangur Susurkaev,Baisangur Susurkaev,PERSON,0.03888888888888888,0.8222222222222223,en,3
-Damian Pinas,Damian Pinas,PERSON,0.03888888888888888,0.8222222222222223,en,3
-Jennifer Lawrence,Jennifer Lawrence,PERSON,0.3333333333333333,0.3333333333333333,en,3
-Jai Opetaia,Jai Opetaia,PERSON,-0.009259259259259264,0.21481481481481482,en,3
-"Brian ""Goze"" Garcia","Brian ""Goze"" Garcia",PERSON,0.011363636363636362,0.0625,en,3
-Digger Rockwell,Digger Rockwell,PERSON,0.0,0.0,en,3
-Joaquin Buckley,Joaquin Buckley,PERSON,0.3,0.26666666666666666,en,3
-Ryan Reynolds,Ryan Reynolds,PERSON,0.07575757575757575,0.3506734006734007,en,3
-John Carpenter,John Carpenter,PERSON,0.0,0.0,en,3
-Annabel Croft,Annabel Croft,PERSON,0.08333333333333333,0.08333333333333333,en,3
-Beneil Dariush,Beneil Dariush,PERSON,-0.051851851851851864,0.09629629629629631,en,3
-Alice Pereira,Alice Pereira,PERSON,0.0,0.5499999999999999,en,3
-Anastasia Steele,Anastasia Steele,PERSON,0.43333333333333335,0.26666666666666666,en,3
 Susan Dell,Susan Dell,PERSON,0.3333333333333333,0.3333333333333333,en,3
 Marc Goddard,Marc Goddard,PERSON,0.24074074074074073,0.2981481481481481,en,3
-Saint Laurent,Saint Laurent,PERSON,0.1111111111111111,0.3333333333333333,en,3
 Kristen Stewart,Kristen Stewart,PERSON,-0.3833333333333333,0.6,en,3
-Emma Reelis,Emma Reelis,PERSON,0.8000000000000002,1.0,en,3
-Bruno Fernandes,Bruno Fernandes,PERSON,0.0,0.0,en,3
-Shamil Gaziev,Shamil Gaziev,PERSON,0.26666666666666666,0.39999999999999997,en,3
-Michael Bisping,Michael Bisping,PERSON,0.022222222222222223,0.011111111111111112,en,3
-Tyra Banks,Tyra Banks,PERSON,-0.009722222222222224,0.24444444444444446,en,3
-Jensen Huang,Jensen Huang,PERSON,-0.025925925925925932,0.048148148148148155,en,3
-Frank Gehry,Frank Gehry,PERSON,-0.09999999999999999,0.5,en,3
-Danny McBride,Danny McBride,PERSON,0.0909090909090909,0.30303030303030304,en,3
-Jon Husted,Jon Husted,PERSON,0.15185185185185185,0.2703703703703704,en,3
 Pat Cummins,Pat Cummins,PERSON,0.0,0.0,en,3
-Raul Rosas Jr,Raul Rosas Jr,PERSON,-0.06666666666666667,0.0,en,3
-Chael Sonnen,Chael Sonnen,PERSON,0.06666666666666668,0.25555555555555554,en,3
 Chuck Liddell,Chuck Liddell,PERSON,0.3333333333333333,0.3333333333333333,en,3
-Bettina Anderson,Bettina Anderson,PERSON,0.09696969696969697,0.39545454545454545,en,3
-Ben Stokes,Ben Stokes,PERSON,-0.16893939393939394,0.5702020202020202,en,3
-Dan Miragliotta,Dan Miragliotta,PERSON,0.061111111111111116,0.10555555555555556,en,3
-Tim Hardaway,Tim Hardaway,PERSON,0.008333333333333333,0.008333333333333333,en,3
+Renato Moicano,Renato Moicano,PERSON,0.08333333333333333,0.13333333333333333,en,3
+Emma Reelis,Emma Reelis,PERSON,0.8000000000000002,1.0,en,3
+Frank Gehry,Frank Gehry,PERSON,-0.09999999999999999,0.5,en,3
+Alice Pereira,Alice Pereira,PERSON,0.0,0.5499999999999999,en,3
+Damian Pinas,Damian Pinas,PERSON,0.03888888888888888,0.8222222222222223,en,3
 Cole Palmer,Cole Palmer,PERSON,-0.19999999999999998,0.3666666666666667,en,3
+John Carpenter,John Carpenter,PERSON,0.0,0.0,en,3
+Shamil Gaziev,Shamil Gaziev,PERSON,0.26666666666666666,0.39999999999999997,en,3
+Beneil Dariush,Beneil Dariush,PERSON,-0.051851851851851864,0.09629629629629631,en,3
+Ryan Garcia,Ryan Garcia,PERSON,0.17777777777777778,0.28888888888888886,en,3
+Shakur Stevenson,Shakur Stevenson,PERSON,0.11,0.17333333333333334,en,3
+Bruno Fernandes,Bruno Fernandes,PERSON,0.0,0.0,en,3
 Yair Rodríguez,Yair Rodríguez,PERSON,0.03333333333333333,0.03333333333333333,en,3
-Marc Basseng,Marc Basseng,PERSON,-0.05,0.05,en,2
-Michael Dell,Michael Dell,PERSON,0.0,0.5,en,2
-Nina Marie Daniele,Nina Marie Daniele,PERSON,0.0,0.25,en,2
-Jurassic Park,Jurassic Park,PERSON,0.0,0.0,en,2
-Brandon Royval,Brandon Royval,PERSON,0.0,0.4,en,2
-Dave Chappelle,Dave Chappelle,PERSON,-0.4666666666666667,0.6944444444444444,en,2
-Vogue Williams,Vogue Williams,PERSON,-0.25,0.7,en,2
-Peter Safran,Peter Safran,PERSON,0.18541666666666667,0.3416666666666666,en,2
-Alexander Volkanvoski,Alexander Volkanvoski,PERSON,0.1125,0.3833333333333333,en,2
-Pablo Larrain,Pablo Larrain,PERSON,-0.5,0.5,en,2
-Angie Sullivan,Angie Sullivan,PERSON,-0.5482142857142858,0.7928571428571428,en,2
-Ken Niumatalolo,Ken Niumatalolo,PERSON,0.0,0.453125,en,2
-Jay Sawvel,Jay Sawvel,PERSON,0.0,0.453125,en,2
-Bruno Mars,Bruno Mars,PERSON,0.0,0.0,en,2
-Cameron Bancroft,Cameron Bancroft,PERSON,0.0,0.0,en,2
-Antonio Plazibat,Antonio Plazibat,PERSON,0.0,0.25,en,2
-Princess Anne,Princess Anne,PERSON,-0.2125,0.325,en,2
-Alex Warren,Alex Warren,PERSON,0.06818181818181818,0.25,en,2
-Saurav Das,Saurav Das,PERSON,0.0,0.0,en,2
-Lamar Jackson,Lamar Jackson,PERSON,0.0,0.0,en,2
-Jeff Krauss,Jeff Krauss,PERSON,0.225,0.25,en,2
-Mike Flanagan,Mike Flanagan,PERSON,0.42487373737373735,0.6963383838383839,en,2
-Yair Rodriguez,Yair Rodriguez,PERSON,0.0625,0.09999999999999999,en,2
-William Chapman,William Chapman,PERSON,-0.2125,0.2875,en,2
-Rob Rausch,Rob Rausch,PERSON,0.1866666666666667,0.5866666666666667,en,2
-Evloev Streaming Live,Evloev Streaming Live,PERSON,0.2356060606060606,0.4625,en,2
-Vasti Spiller,Vasti Spiller,PERSON,0.275,0.3125,en,2
-Carlie Irsay-Gordon,Carlie Irsay-Gordon,PERSON,0.15833333333333333,0.6583333333333334,en,2
-Shahid Khan,Shahid Khan,PERSON,0.0,0.03333333333333333,en,2
-Maddie Evans,Maddie Evans,PERSON,0.0,0.05,en,2
+Dan Miragliotta,Dan Miragliotta,PERSON,0.061111111111111116,0.10555555555555556,en,3
+Ryan Reynolds,Ryan Reynolds,PERSON,0.07575757575757575,0.3506734006734007,en,3
+Justin Baldoni,Justin Baldoni,PERSON,0.07575757575757575,0.3506734006734007,en,3
+Martin Bakole,Martin Bakole,PERSON,0.0,0.0,en,3
+Bruce Lee,Bruce Lee,PERSON,0.14825396825396828,0.23174603174603173,en,3
+Joe Louis,Joe Louis,PERSON,0.26666666666666666,0.425,en,3
+Annabel Croft,Annabel Croft,PERSON,0.08333333333333333,0.08333333333333333,en,3
+Baisangur Susurkaev,Baisangur Susurkaev,PERSON,0.03888888888888888,0.8222222222222223,en,3
+Joaquin Buckley,Joaquin Buckley,PERSON,0.3,0.26666666666666666,en,3
+Saint Laurent,Saint Laurent,PERSON,0.1111111111111111,0.3333333333333333,en,3
+Raul Rosas Jr,Raul Rosas Jr,PERSON,-0.06666666666666667,0.0,en,3
+Tate McRae,Tate McRae,PERSON,0.22294372294372297,0.462987012987013,en,3
+Ben Stokes,Ben Stokes,PERSON,-0.16893939393939394,0.5702020202020202,en,3
 Chris Ballard,Chris Ballard,PERSON,0.15833333333333333,0.6583333333333334,en,2
-Jim WATSON,Jim WATSON,PERSON,0.0553030303030303,0.1087878787878788,en,2
-Kelly Loeffler,Kelly Loeffler,PERSON,0.35,0.95,en,2
+Lady Kitty Spencer,Lady Kitty Spencer,PERSON,0.0,0.0,en,2
+Carlie Irsay-Gordon,Carlie Irsay-Gordon,PERSON,0.15833333333333333,0.6583333333333334,en,2
+Suu Kyi,Suu Kyi,PERSON,0.15,0.45,en,2
+Shahid Khan,Shahid Khan,PERSON,0.0,0.03333333333333333,en,2
+Vasti Spiller,Vasti Spiller,PERSON,0.275,0.3125,en,2
+Alexander Volkanvoski,Alexander Volkanvoski,PERSON,0.1125,0.3833333333333333,en,2
+Maddie Evans,Maddie Evans,PERSON,0.0,0.05,en,2
+Dricus du Plessis,Dricus du Plessis,PERSON,0.05416666666666667,0.3177083333333333,en,2
 Polymarket Promo Code FOX,Polymarket Promo Code FOX,PERSON,0.0,0.0,en,2
+Evloev Streaming Live,Evloev Streaming Live,PERSON,0.2356060606060606,0.4625,en,2
+Richard Teng,Richard Teng,PERSON,0.125,0.15625,en,2
 Abdul El-Sayed,Abdul El-Sayed,PERSON,-0.02500000000000001,0.29166666666666663,en,2
 Thomas Markle Jr,Thomas Markle Jr,PERSON,0.0,0.0,en,2
-Esteban Ribovics,Esteban Ribovics,PERSON,0.0,0.8,en,2
-Thomas Markle Sr,Thomas Markle Sr,PERSON,0.0,0.0,en,2
-Gallagher PREM Rugby,Gallagher PREM Rugby,PERSON,0.0,0.0,en,2
-Tom Jr,Tom Jr,PERSON,0.0,0.0,en,2
-Tom Nolan,Tom Nolan,PERSON,0.09166666666666667,0.15833333333333333,en,2
-Saint Laurent’s,Saint Laurent’s,PERSON,0.08333333333333333,0.25,en,2
-Doug Pagitt,Doug Pagitt,PERSON,0.016666666666666663,0.55,en,2
-Jacobe Smith,Jacobe Smith,PERSON,0.0,0.0,en,2
-Brenda Song,Brenda Song,PERSON,0.125,0.5,en,2
-Richard Teng,Richard Teng,PERSON,0.125,0.15625,en,2
-Deontay Wilder,Deontay Wilder,PERSON,0.0625,0.4375,en,2
-Felix McCorquodale,Felix McCorquodale,PERSON,0.125,0.125,en,2
-Lily Saffron Coleman,Lily Saffron Coleman,PERSON,0.125,0.125,en,2
-Suu Kyi,Suu Kyi,PERSON,0.15,0.45,en,2
-Rory McIlroy,Rory McIlroy,PERSON,-0.2,0.4,en,2
+RIATH AL-SAMARRAI,RIATH AL-SAMARRAI,PERSON,-0.3833333333333333,0.6666666666666667,en,2
+Muhammad Ali American Boxing Revival Act,Muhammad Ali American Boxing Revival Act,PERSON,0.0,0.0,en,2
+Saurav Das,Saurav Das,PERSON,0.0,0.0,en,2
+Eugene Bareman,Eugene Bareman,PERSON,0.4000000000000001,0.6999999999999998,en,2
+Mosvar Evloev,Mosvar Evloev,PERSON,0.33,0.225,en,2
+Calvin Kattar,Calvin Kattar,PERSON,0.33,0.225,en,2
+Antonio Plazibat,Antonio Plazibat,PERSON,0.0,0.25,en,2
+Cameron Bancroft,Cameron Bancroft,PERSON,0.0,0.0,en,2
+Pedro Rizzo,Pedro Rizzo,PERSON,0.0,0.25,en,2
+Cyril Gane,Cyril Gane,PERSON,0.0,0.0,en,2
+Terrance McKinney,Terrance McKinney,PERSON,0.0,0.0,en,2
+Max Gimenis,Max Gimenis,PERSON,0.18571428571428572,0.35099206349206347,en,2
+Peter Safran,Peter Safran,PERSON,0.18541666666666667,0.3416666666666666,en,2
+Brandon Royval,Brandon Royval,PERSON,0.0,0.4,en,2
+Nina Marie Daniele,Nina Marie Daniele,PERSON,0.0,0.25,en,2
+Marc Basseng,Marc Basseng,PERSON,-0.05,0.05,en,2
+Dave Chappelle,Dave Chappelle,PERSON,-0.4666666666666667,0.6944444444444444,en,2
+Jarrett Renshaw,Jarrett Renshaw,PERSON,0.003703703703703704,0.2296296296296296,en,2
+Angie Sullivan,Angie Sullivan,PERSON,-0.5482142857142858,0.7928571428571428,en,2
 Lucas Lutkus,Lucas Lutkus,PERSON,0.0,1.0,en,2
-Lisa Rinna,Lisa Rinna,PERSON,0.1866666666666667,0.5866666666666667,en,2
-Emma Power,Emma Power,PERSON,0.3181818181818182,0.7272727272727273,en,2
-Tom Bower,Tom Bower,PERSON,0.21666666666666667,0.43333333333333335,en,2
-Deiveson Figueiredo,Deiveson Figueiredo,PERSON,-0.09444444444444444,0.4666666666666667,en,2
-Mitch McConnell,Mitch McConnell,PERSON,-0.14636363636363636,0.675,en,2
-Andrew Dismukes,Andrew Dismukes,PERSON,-0.10397727272727272,0.625,en,2
-Blake Lively,Blake Lively,PERSON,0.0034090909090909033,0.5125,en,2
-Vincent Paterson,Vincent Paterson,PERSON,0.5,0.75,en,2
-Liz Shannon Miller,Liz Shannon Miller,PERSON,-0.11875000000000001,0.625,en,2
-Lady Amelia Spencer,Lady Amelia Spencer,PERSON,0.03333333333333333,0.43333333333333335,en,2
-Greg Mallet,Greg Mallet,PERSON,0.03333333333333333,0.43333333333333335,en,2
-Ozzy Martin,Ozzy Martin,PERSON,0.09999999999999999,0.06666666666666667,en,2
-Prabal Gurung,Prabal Gurung,PERSON,0.3621212121212121,0.5292929292929293,en,2
-Ashley Padilla,Ashley Padilla,PERSON,-0.10397727272727272,0.625,en,2
-Michael Lewis,Michael Lewis,PERSON,0.35,0.575,en,2
-Alex Young,Alex Young,PERSON,-0.175,0.55,en,2
-Angela Kelly,Angela Kelly,PERSON,0.03333333333333333,0.25,en,2
-Donald Cerrone,Donald Cerrone,PERSON,0.0,0.0,en,2
-Hasnat Khan,Hasnat Khan,PERSON,0.28106060606060607,0.49797979797979797,en,2
-Juana Summers,Juana Summers,PERSON,-0.015151515151515152,0.2606060606060606,en,2
-Alex BillingtonOctober,Alex BillingtonOctober,PERSON,-0.25,0.15,en,2
-Jordana Mollick,Jordana Mollick,PERSON,0.25,0.5,en,2
-Payton Talbott,Payton Talbott,PERSON,-0.09444444444444444,0.4666666666666667,en,2
-Nick Antosca,Nick Antosca,PERSON,0.5,0.9,en,2
-Armando Iannucci,Armando Iannucci,PERSON,-0.04027777777777778,0.2111111111111111,en,1
-Imavov ne,Imavov ne,PERSON,-0.1,0.4,en,1
-Sundown doxxes,Sundown doxxes,PERSON,0.0,0.0,en,1
-Amazon MGM,Amazon MGM,PERSON,-0.06666666666666667,0.2888888888888889,en,1
-Renato Mo,Renato Mo,PERSON,0.16666666666666666,0.3333333333333333,en,1
-Cristian Nogueira,Cristian Nogueira,PERSON,0.3333333333333333,0.5,en,1
-Changed Lowen,Changed Lowen,PERSON,0.0,0.0,en,1
-BANJA LUKA,BANJA LUKA,PERSON,0.0,0.06666666666666667,en,1
-Onshoring WI,Onshoring WI,PERSON,0.06818181818181818,0.7272727272727273,en,1
-Revealing Life Lesson,Revealing Life Lesson,PERSON,0.19999999999999998,0.6666666666666666,en,1
-Pamela Abdy,Pamela Abdy,PERSON,0.07878787878787878,0.4181818181818182,en,1
-John Goodman,John Goodman,PERSON,-0.16666666666666666,0.43333333333333335,en,1
-James Colthurst,James Colthurst,PERSON,-0.35,0.6499999999999999,en,1
-Cody Thicknesse,Cody Thicknesse,PERSON,-0.15000000000000002,0.8,en,1
-Michael De Luca,Michael De Luca,PERSON,0.07878787878787878,0.4181818181818182,en,1
-Jai Opet,Jai Opet,PERSON,0.0,0.0,en,1
-Terence Cra,Terence Cra,PERSON,1.0,0.9,en,1
-Ciaron Brown,Ciaron Brown,PERSON,0.24166666666666667,0.3527777777777778,en,1
-Michael O,Michael O,PERSON,0.0,1.0,en,1
-Jean-Paul Lebosnoyani,Jean-Paul Lebosnoyani,PERSON,0.16,0.5399999999999999,en,1
-Erik ten Hag,Erik ten Hag,PERSON,0.0,0.0,en,1
-Mike Malott,Mike Malott,PERSON,0.25,0.75,en,1
-Man United,Man United,PERSON,0.2,0.2,en,1
-Marcos “Parrumpa,Marcos “Parrumpa,PERSON,0.125,0.625,en,1
-– Erik ten Hag takes brutal,– Erik ten Hag takes brutal,PERSON,-0.4375,0.5,en,1
-Makhachev wil,Makhachev wil,PERSON,0.17857142857142858,0.4142857142857143,en,1
-Nate Jones,Nate Jones,PERSON,0.0,0.0,en,1
-Alex Pereria,Alex Pereria,PERSON,0.04545454545454545,0.15151515151515152,en,1
-MMA pound,MMA pound,PERSON,-0.6666666666666666,1.0,en,1
-Hideo Kojima,Hideo Kojima,PERSON,0.09659090909090909,0.4386363636363636,en,1
-Lauren Tsai,Lauren Tsai,PERSON,0.09659090909090909,0.4386363636363636,en,1
-Matthew McConaughey,Matthew McConaughey,PERSON,0.25,0.3333333333333333,en,1
-Lowen Ashleigh,Lowen Ashleigh,PERSON,0.0,0.0,en,1
-James Boutique,James Boutique,PERSON,0.0,0.0,en,1
-Flavio Bolsonaro,Flavio Bolsonaro,PERSON,0.05,0.2,en,1
-Alejandro G Iñárritus,Alejandro G Iñárritus,PERSON,0.06666666666666667,0.6166666666666667,en,1
-Nick Diaz,Nick Diaz,PERSON,0.0,0.1,en,1
-Marcello Hernández,Marcello Hernández,PERSON,-0.053409090909090906,0.5833333333333333,en,1
-Marcello Hernánde,Marcello Hernánde,PERSON,0.0,0.0,en,1
-Georges St-Pierre,Georges St-Pierre,PERSON,0.9,0.875,en,1
-Alejandro G Iñárritu,Alejandro G Iñárritu,PERSON,0.3333333333333333,0.6833333333333332,en,1
-Evloev & Yan,Evloev & Yan,PERSON,0.0,0.0,en,1
-Volkanovski v Lopes,Volkanovski v Lopes,PERSON,0.0,0.0,en,1
-Chris Mar,Chris Mar,PERSON,0.0,0.0,en,1
-Farid Basharat,Farid Basharat,PERSON,0.8,0.4,en,1
-Prophet Muhammad,Prophet Muhammad,PERSON,0.0,0.0,en,1
-Trump Fired,Trump Fired,PERSON,0.0,0.0,en,1
-Lerone Murphy,Lerone Murphy,PERSON,0.26666666666666666,0.4666666666666666,en,1
-Michael Bispi,Michael Bispi,PERSON,0.0,0.375,en,1
-Elie Saab,Elie Saab,PERSON,0.0,0.0,en,1
-Tom Hardy & Guy,Tom Hardy & Guy,PERSON,0.0,0.0,en,1
-Kimberley Guilfoyle’s,Kimberley Guilfoyle’s,PERSON,0.0,0.0,en,1
-Strickland def,Strickland def,PERSON,0.35,0.55,en,1
-John Garz,John Garz,PERSON,0.8,0.4,en,1
-Prates & Morales,Prates & Morales,PERSON,0.0,0.0,en,1
-BMF Title,BMF Title,PERSON,0.0,0.0,en,1
-Hermes Birkin,Hermes Birkin,PERSON,-0.05555555555555556,0.29444444444444445,en,1
-Louis Vuitton,Louis Vuitton,PERSON,-0.05555555555555556,0.29444444444444445,en,1
-John Steinbecks,John Steinbecks,PERSON,0.6,0.75,en,1
-Flavio Bolson,Flavio Bolson,PERSON,0.06785714285714285,0.4464285714285714,en,1
-MS Dhoni,MS Dhoni,PERSON,0.17662337662337663,0.5006493506493507,en,1
-Joe Scarborough,Joe Scarborough,PERSON,0.24074074074074078,0.5296296296296297,en,1
-Taegan Goddard,Taegan Goddard,PERSON,0.24074074074074078,0.5296296296296297,en,1
-Marcello H,Marcello H,PERSON,0.007272727272727275,0.6,en,1
-Kyle Marley,Kyle Marley,PERSON,0.3333333333333333,0.41666666666666663,en,1
-RAF Win,RAF Win,PERSON,0.8,0.4,en,1
-MMA hisory,MMA hisory,PERSON,0.4222222222222223,0.4777777777777778,en,1
-Tom Holland,Tom Holland,PERSON,-0.3,0.75,en,1
-Tsarukyan Slaps,Tsarukyan Slaps,PERSON,0.0,0.0,en,1
-Dagestani wou,Dagestani wou,PERSON,-0.225,0.175,en,1
-Alvaro Colmenero,Alvaro Colmenero,PERSON,-0.225,0.175,en,1
-Thomas Markle,Thomas Markle,PERSON,-0.3833333333333333,0.6277777777777778,en,1
-Ingrid Seward,Ingrid Seward,PERSON,0.5,0.9,en,1
-Nikita Hand,Nikita Hand,PERSON,-0.05,0.05,en,1
-Zoe Kazan,Zoe Kazan,PERSON,0.6,0.75,en,1
-Tye Ruotolo,Tye Ruotolo,PERSON,0.125,0.23958333333333334,en,1
-Bia Mesquita,Bia Mesquita,PERSON,0.0,0.0,en,1
-Kevin Holland,Kevin Holland,PERSON,0.0,0.0,en,1
-Team Khabib,Team Khabib,PERSON,-0.041666666666666664,0.3138888888888889,en,1
-Terrance Chatman,Terrance Chatman,PERSON,-0.1,0.4,en,1
-Tommy McMillen,Tommy McMillen,PERSON,0.0,0.5,en,1
-Michael Jackson,Michael Jackson,PERSON,0.0,0.0,en,1
-Jason Davis,Jason Davis,PERSON,0.13636363636363635,0.45454545454545453,en,1
-Rama Duwaji,Rama Duwaji,PERSON,0.13636363636363635,0.45454545454545453,en,1
-Madonna Choreographer Vincent Paterson,Madonna Choreographer Vincent Paterson,PERSON,0.0,0.0,en,1
-Olena Harmash KYIV,Olena Harmash KYIV,PERSON,0.06,0.6799999999999999,en,1
-Yas Hote,Yas Hote,PERSON,0.0,0.0,en,1
-Steve Rosenberg,Steve Rosenberg,PERSON,0.0,0.0,en,1
-McBride i,McBride i,PERSON,0.13636363636363635,0.45454545454545453,en,1
-American Harrison,American Harrison,PERSON,0.125,0.16666666666666666,en,1
-wara con,wara con,PERSON,0.10982142857142857,0.40089285714285716,en,1
-Pimblett h,Pimblett h,PERSON,0.0,0.1,en,1
+Rory McIlroy,Rory McIlroy,PERSON,-0.2,0.4,en,2
+Kelly Loeffler,Kelly Loeffler,PERSON,0.35,0.95,en,2
+Jacobe Smith,Jacobe Smith,PERSON,0.0,0.0,en,2
+Michael Bisping,Michael Bisping,PERSON,0.03333333333333333,0.016666666666666666,en,2
+Doug Pagitt,Doug Pagitt,PERSON,0.016666666666666663,0.55,en,2
+Saint Laurent’s,Saint Laurent’s,PERSON,0.08333333333333333,0.25,en,2
+Tom Nolan,Tom Nolan,PERSON,0.09166666666666667,0.15833333333333333,en,2
+Tom Jr,Tom Jr,PERSON,0.0,0.0,en,2
+Thomas Markle Sr,Thomas Markle Sr,PERSON,0.0,0.0,en,2
+Jim WATSON,Jim WATSON,PERSON,0.0553030303030303,0.1087878787878788,en,2
+Floyd Mayweather,Floyd Mayweather,PERSON,0.1,0.1,en,2
+Mike Flanagan,Mike Flanagan,PERSON,0.42487373737373735,0.6963383838383839,en,2
+Jay Sawvel,Jay Sawvel,PERSON,0.0,0.453125,en,2
+Jeff Krauss,Jeff Krauss,PERSON,0.225,0.25,en,2
+Michael Dell,Michael Dell,PERSON,0.0,0.5,en,2
+Brenda Song,Brenda Song,PERSON,0.125,0.5,en,2
+Jurassic Park,Jurassic Park,PERSON,0.0,0.0,en,2
+William Chapman,William Chapman,PERSON,-0.2125,0.2875,en,2
+"Brian ""Goze"" Garcia","Brian ""Goze"" Garcia",PERSON,0.017045454545454544,0.09375,en,2
+Esteban Ribovics,Esteban Ribovics,PERSON,0.0,0.8,en,2
+Tina Brown,Tina Brown,PERSON,-0.5,0.5,en,2
+Pablo Larrain,Pablo Larrain,PERSON,-0.5,0.5,en,2
+Felix McCorquodale,Felix McCorquodale,PERSON,0.125,0.125,en,2
+OG Anunoby,OG Anunoby,PERSON,0.1893939393939394,0.3090909090909091,en,2
+Ken Niumatalolo,Ken Niumatalolo,PERSON,0.0,0.453125,en,2
+Lily Saffron Coleman,Lily Saffron Coleman,PERSON,0.125,0.125,en,2
+MMA Junkie,MMA Junkie,PERSON,0.26805555555555555,0.5402777777777777,en,2
+Vogue Williams,Vogue Williams,PERSON,-0.25,0.7,en,2
+Jennifer Lawrence,Jennifer Lawrence,PERSON,0.5,0.5,en,2
+Gallagher PREM Rugby,Gallagher PREM Rugby,PERSON,0.0,0.0,en,2
+Bruno Mars,Bruno Mars,PERSON,0.0,0.0,en,2
+Ariana Grande,Ariana Grande,PERSON,0.0,0.0,en,2
+Aleksandre Topuria,Aleksandre Topuria,PERSON,0.0,0.125,en,1
+Gane v Hokit,Gane v Hokit,PERSON,0.0,0.0,en,1
+AMANDA PLATELL,AMANDA PLATELL,PERSON,0.0,0.5,en,1
+Reanalyzing Russell Brand’s,Reanalyzing Russell Brand’s,PERSON,0.1090909090909091,0.6886363636363637,en,1
+Mohammed Ben Sulayem,Mohammed Ben Sulayem,PERSON,0.0,0.5,en,1
+Russell Brand Take On New Meaning,Russell Brand Take On New Meaning,PERSON,0.13636363636363635,0.45454545454545453,en,1
+Paul Matthews,Paul Matthews,PERSON,0.06818181818181818,0.2606060606060606,en,1
+Shara Bullet,Shara Bullet,PERSON,0.0,0.0,en,1
+Jack Bury,Jack Bury,PERSON,0.0,0.0,en,1
+Jax Irwin,Jax Irwin,PERSON,-0.0625,0.22083333333333333,en,1
+Nina Drama,Nina Drama,PERSON,0.2,0.1,en,1
+Newfoundlander Paul Matthews,Newfoundlander Paul Matthews,PERSON,-0.0625,0.22083333333333333,en,1
+Shavat Rakhmonov,Shavat Rakhmonov,PERSON,0.0,0.0,en,1
+Islam Makchachev,Islam Makchachev,PERSON,0.0,0.0,en,1
+Alex BillingtonOctober,Alex BillingtonOctober,PERSON,0.0,0.0,en,1
+Kirill Dmitriev,Kirill Dmitriev,PERSON,0.0,0.0,en,1
 Serhii Okunev,Serhii Okunev,PERSON,0.0,0.0,en,1
-Steve Holland’s,Steve Holland’s,PERSON,0.0,0.0,en,1
-Tim Robinson,Tim Robinson,PERSON,0.0,0.0,en,1
-Steve Holland,Steve Holland,PERSON,0.0,0.0,en,1
-tim hardaway sr,tim hardaway sr,PERSON,0.025,0.025,en,1
-Jeffrey Katzenberg,Jeffrey Katzenberg,PERSON,0.0,0.0,en,1
-Stefan Borson,Stefan Borson,PERSON,0.0,0.0,en,1
-Joshua Hunt,Joshua Hunt,PERSON,0.2,0.3,en,1
-Alice Huang,Alice Huang,PERSON,0.0,0.0,en,1
-Nicky Butt,Nicky Butt,PERSON,-0.3,0.55,en,1
+Dan Brown,Dan Brown,PERSON,0.0,0.0,en,1
+Hilaria Baldwin,Hilaria Baldwin,PERSON,-0.5666666666666667,0.7666666666666666,en,1
+wara con,wara con,PERSON,0.10982142857142857,0.40089285714285716,en,1
+American Harrison,American Harrison,PERSON,0.125,0.16666666666666666,en,1
+Hathaway Movie,Hathaway Movie,PERSON,0.0,0.0,en,1
+Steve Rosenberg,Steve Rosenberg,PERSON,0.0,0.0,en,1
+Volodymyr Zelenskyhas,Volodymyr Zelenskyhas,PERSON,0.0,0.0,en,1
+Shara Mag,Shara Mag,PERSON,0.16666666666666666,0.3333333333333333,en,1
+Jeff Bottari,Jeff Bottari,PERSON,0.0,0.0,en,1
+Charlie Chaplin,Charlie Chaplin,PERSON,0.2676767676767677,0.3737373737373737,en,1
+the Prince of Wales,the Prince of Wales,PERSON,0.8,1.0,en,1
+David Lawder WEST PALM BEACH,David Lawder WEST PALM BEACH,PERSON,0.003703703703703704,0.2296296296296296,en,1
+Molly Riley,Molly Riley,PERSON,-0.009666666666666657,0.3123333333333333,en,1
+Job Offer,Job Offer,PERSON,0.0,0.0,en,1
+Apprentice ho,Apprentice ho,PERSON,0.0,0.0,en,1
+DONALD Trump,DONALD Trump,PERSON,0.0,0.3333333333333333,en,1
+Brad Penner-Imagn,Brad Penner-Imagn,PERSON,0.016666666666666666,0.11666666666666665,en,1
+Trumps MAGA administr,Trumps MAGA administr,PERSON,0.13,0.38500000000000006,en,1
+Israel Adeanya,Israel Adeanya,PERSON,0.0,0.0,en,1
+Page Six,Page Six,PERSON,0.13636363636363635,0.45454545454545453,en,1
+Liverpool FC,Liverpool FC,PERSON,-0.1,0.2,en,1
+Mr White,Mr White,PERSON,0.0,0.0,en,1
+White triumpha,White triumpha,PERSON,0.008333333333333333,0.016666666666666666,en,1
+Yas Hote,Yas Hote,PERSON,0.0,0.0,en,1
+Waldo Cortes-Acosta,Waldo Cortes-Acosta,PERSON,0.1,0.2,en,1
+Tatiana Suarez,Tatiana Suarez,PERSON,0.0,0.0,en,1
+Nakisa Bidarian,Nakisa Bidarian,PERSON,0.0,0.0,en,1
+Dan Tom,Dan Tom,PERSON,0.0,0.0,en,1
+Brendan Schaub,Brendan Schaub,PERSON,0.5,0.5,en,1
+Yaroslav Amosov Showdown,Yaroslav Amosov Showdown,PERSON,0.0,0.0,en,1
+Real Ame,Real Ame,PERSON,0.06666666666666667,0.18333333333333335,en,1
+Johnny Walker,Johnny Walker,PERSON,0.1,0.2,en,1
+Rama Duwaji,Rama Duwaji,PERSON,0.13636363636363635,0.45454545454545453,en,1
+Olena Harmash KYIV,Olena Harmash KYIV,PERSON,0.06,0.6799999999999999,en,1
+Solomon Adebayo,Solomon Adebayo,PERSON,0.375,0.75,en,1
+McNally Jackson,McNally Jackson,PERSON,-0.5,0.5,en,1
 Manchester United,Manchester United,PERSON,-0.3,0.55,en,1
-Depositphotos Hardaway,Depositphotos Hardaway,PERSON,0.0,0.0,en,1
-Luke Riley,Luke Riley,PERSON,0.16666666666666666,0.3333333333333333,en,1
-Robert Redford,Robert Redford,PERSON,-0.3333333333333333,0.6666666666666666,en,1
+Nicky Butt,Nicky Butt,PERSON,-0.3,0.55,en,1
+Brian Ortega,Brian Ortega,PERSON,0.26,0.2,en,1
+Youssef Zalal,Youssef Zalal,PERSON,0.26,0.2,en,1
+Alice Huang,Alice Huang,PERSON,0.0,0.0,en,1
+Marcus “Conan,Marcus “Conan,PERSON,0.25,0.25,en,1
+Mateus Antunes,Mateus Antunes,PERSON,-0.1,0.1,en,1
+Joshua Hunt,Joshua Hunt,PERSON,0.2,0.3,en,1
+Jiri Prochazk,Jiri Prochazk,PERSON,-0.06944444444444445,0.3194444444444444,en,1
+Stefan Borson,Stefan Borson,PERSON,0.0,0.0,en,1
+City Kickboxing,City Kickboxing,PERSON,0.0,0.0,en,1
+Bella Mir,Bella Mir,PERSON,0.0,0.0,en,1
+Digs Digger,Digs Digger,PERSON,0.0,0.75,en,1
+Ariana Gran,Ariana Gran,PERSON,0.0,0.0,en,1
+Shazia Ilmi,Shazia Ilmi,PERSON,0.25,0.35,en,1
+Alex Warren,Alex Warren,PERSON,0.0,0.0,en,1
+Garry Vs,Garry Vs,PERSON,0.35,0.55,en,1
+Amosov Odds,Amosov Odds,PERSON,0.35,0.55,en,1
+Ian Machado-Garry,Ian Machado-Garry,PERSON,0.0,1.0,en,1
+Matchroom Sport,Matchroom Sport,PERSON,0.33,0.52,en,1
+Mike Coppinger r,Mike Coppinger r,PERSON,0.33,0.52,en,1
+Anderson Silva,Anderson Silva,PERSON,0.0,0.0,en,1
+Taylor Hill,Taylor Hill,PERSON,0.2337662337662337,0.6649350649350649,en,1
+Daniel Kinahan,Daniel Kinahan,PERSON,0.08333333333333333,0.6055555555555555,en,1
+Nick Finney,Nick Finney,PERSON,-0.1,0.1,en,1
+Ed Mulholland,Ed Mulholland,PERSON,0.0,0.0,en,1
 Gane vi,Gane vi,PERSON,0.0,0.0,en,1
 Alexander Volklanovski,Alexander Volklanovski,PERSON,0.4,0.45,en,1
-Aljamain Sterling,Aljamain Sterling,PERSON,0.0,0.0,en,1
-Qatar KO,Qatar KO,PERSON,0.0,0.0,en,1
-Thomas Cruise Mapother IV,Thomas Cruise Mapother IV,PERSON,0.0,0.1,en,1
-Andrew Garfield,Andrew Garfield,PERSON,-0.3333333333333333,0.6666666666666666,en,1
-Pinocchio Pat,Pinocchio Pat,PERSON,0.0,0.0,en,1
-Kirill Dmitriev,Kirill Dmitriev,PERSON,0.0,0.0,en,1
-Islam Makchachev,Islam Makchachev,PERSON,0.0,0.0,en,1
-Nina Drama,Nina Drama,PERSON,0.2,0.1,en,1
-Kali Uchis,Kali Uchis,PERSON,0.0,0.0,en,1
-Aleksandre Topuria,Aleksandre Topuria,PERSON,0.0,0.125,en,1
-Real Ame,Real Ame,PERSON,0.06666666666666667,0.18333333333333335,en,1
-Job Offer,Job Offer,PERSON,0.0,0.0,en,1
-Israel Adeanya,Israel Adeanya,PERSON,0.0,0.0,en,1
-Timothée Chalamet,Timothée Chalamet,PERSON,0.0,0.0,en,1
-Mr White,Mr White,PERSON,0.0,0.0,en,1
-Sean Penn,Sean Penn,PERSON,-0.4,0.4,en,1
-Jeff Bottari,Jeff Bottari,PERSON,0.0,0.0,en,1
-Apprentice ho,Apprentice ho,PERSON,0.0,0.0,en,1
-Volodymyr Zelenskyhas,Volodymyr Zelenskyhas,PERSON,0.0,0.0,en,1
-Reanalyzing Russell Brand’s,Reanalyzing Russell Brand’s,PERSON,0.1090909090909091,0.6886363636363637,en,1
-Don Jr,Don Jr,PERSON,0.0,0.3416666666666666,en,1
-Amazon MGM Studio’s,Amazon MGM Studio’s,PERSON,0.27714285714285714,0.3871428571428571,en,1
-Hasan Piker,Hasan Piker,PERSON,0.0,0.0,en,1
-Steve Kornacki,Steve Kornacki,PERSON,0.0,0.0,en,1
-Yoel Romer,Yoel Romer,PERSON,0.0,0.0,en,1
-Molly Riley,Molly Riley,PERSON,-0.009666666666666657,0.3123333333333333,en,1
-DONALD Trump,DONALD Trump,PERSON,0.0,0.3333333333333333,en,1
-Jeremy Crawford,Jeremy Crawford,PERSON,-0.3,0.6,en,1
-Yaroslav Amosov Showdown,Yaroslav Amosov Showdown,PERSON,0.0,0.0,en,1
-Jack Bury,Jack Bury,PERSON,0.0,0.0,en,1
-Shara Bullet,Shara Bullet,PERSON,0.0,0.0,en,1
-Russell Brand Take On New Meaning,Russell Brand Take On New Meaning,PERSON,0.13636363636363635,0.45454545454545453,en,1
-Mohammed Ben Sulayem,Mohammed Ben Sulayem,PERSON,0.0,0.5,en,1
-AMANDA PLATELL,AMANDA PLATELL,PERSON,0.0,0.5,en,1
-Shavat Rakhmonov,Shavat Rakhmonov,PERSON,0.0,0.0,en,1
-Shara Mag,Shara Mag,PERSON,0.16666666666666666,0.3333333333333333,en,1
-Josh Harnett,Josh Harnett,PERSON,0.5,0.9,en,1
-Brad Penner-Imagn,Brad Penner-Imagn,PERSON,0.016666666666666666,0.11666666666666665,en,1
-Dan Tom,Dan Tom,PERSON,0.0,0.0,en,1
-Tatiana Suarez,Tatiana Suarez,PERSON,0.0,0.0,en,1
-Waldo Cortes-Acosta,Waldo Cortes-Acosta,PERSON,0.1,0.2,en,1
-Johnny Walker,Johnny Walker,PERSON,0.1,0.2,en,1
-White triumpha,White triumpha,PERSON,0.008333333333333333,0.016666666666666666,en,1
-CHARLOTTE GRIFFITHS,CHARLOTTE GRIFFITHS,PERSON,0.0,0.0,en,1
-Trumps MAGA administr,Trumps MAGA administr,PERSON,0.13,0.38500000000000006,en,1
-Vanessa Trump,Vanessa Trump,PERSON,0.0,0.3416666666666666,en,1
-Zach Baron,Zach Baron,PERSON,0.0,0.0,en,1
-Eric Villency,Eric Villency,PERSON,0.0,0.3416666666666666,en,1
-Stephen King,Stephen King,PERSON,0.2815656565656566,0.6654040404040403,en,1
-Robert Langdon,Robert Langdon,PERSON,0.2888888888888889,0.4777777777777778,en,1
-Dan Brown,Dan Brown,PERSON,0.0,0.0,en,1
-Charlie Chaplin,Charlie Chaplin,PERSON,0.2676767676767677,0.3737373737373737,en,1
-Emily Crook,Emily Crook,PERSON,0.5,1.0,en,1
-Page Six,Page Six,PERSON,0.13636363636363635,0.45454545454545453,en,1
-the Prince of Wales,the Prince of Wales,PERSON,0.8,1.0,en,1
-Liverpool FC,Liverpool FC,PERSON,-0.1,0.2,en,1
-Nakisa Bidarian,Nakisa Bidarian,PERSON,0.0,0.0,en,1
-Brendan Schaub,Brendan Schaub,PERSON,0.5,0.5,en,1
-Madolyn Tipton,Madolyn Tipton,PERSON,0.5,1.0,en,1
-Emily Cr,Emily Cr,PERSON,0.0,0.0,en,1
-Paul Matthews,Paul Matthews,PERSON,0.06818181818181818,0.2606060606060606,en,1
-Jax Irwin,Jax Irwin,PERSON,-0.0625,0.22083333333333333,en,1
-Newfoundlander Paul Matthews,Newfoundlander Paul Matthews,PERSON,-0.0625,0.22083333333333333,en,1
-Oliver Stone,Oliver Stone,PERSON,0.35000000000000003,0.5833333333333334,en,1
-Hilaria Baldwin,Hilaria Baldwin,PERSON,-0.5666666666666667,0.7666666666666666,en,1
-Hathaway Movie,Hathaway Movie,PERSON,0.0,0.0,en,1
-Stephen King Movie,Stephen King Movie,PERSON,0.5681818181818181,0.7272727272727273,en,1
-Lovecraftian dread,Lovecraftian dread,PERSON,0.0,0.0,en,1
-Tyriq Withers,Tyriq Withers,PERSON,0.1875,0.30833333333333335,en,1
-Nicki Minaj,Nicki Minaj,PERSON,0.0,0.0,en,1
-John Cena,John Cena,PERSON,0.0,0.0,en,1
-Sam Richardson,Sam Richardson,PERSON,0.0,0.0,en,1
-Brenda Song’s,Brenda Song’s,PERSON,0.5,0.6,en,1
-Jero Guerra,Jero Guerra,PERSON,0.03409090909090909,0.1875,en,1
-Arturo Castro,Arturo Castro,PERSON,0.0,0.0,en,1
-Rubio Grow,Rubio Grow,PERSON,0.0,0.0,en,1
-Kalle Sauerland,Kalle Sauerland,PERSON,0.125,0.16666666666666666,en,1
-Matchroom Boxing’s,Matchroom Boxing’s,PERSON,0.0,0.0,en,1
-Canelo Alvarez,Canelo Alvarez,PERSON,0.125,0.875,en,1
-the Prophet Muhammad h,the Prophet Muhammad h,PERSON,-0.2555555555555556,0.49444444444444446,en,1
-the Prophet,the Prophet,PERSON,-0.2555555555555556,0.49444444444444446,en,1
-Lady Kitty,Lady Kitty,PERSON,0.5,0.7,en,1
-Melanie Griffith,Melanie Griffith,PERSON,0.5,1.0,en,1
-Lily Coleman,Lily Coleman,PERSON,0.0,0.0,en,1
-Don Johnson,Don Johnson,PERSON,0.5,1.0,en,1
-MMA Junkie,MMA Junkie,PERSON,0.3361111111111111,0.6805555555555555,en,1
-Julius Walker,Julius Walker,PERSON,0.0,0.0,en,1
-Oliver Stones White Lies,Oliver Stones White Lies,PERSON,0.125,0.16666666666666666,en,1
-Digs Digger,Digs Digger,PERSON,0.0,0.75,en,1
+Dayne Fox,Dayne Fox,PERSON,0.0625,0.5,en,1
 Guillermo del Toro,Guillermo del Toro,PERSON,0.5,0.55,en,1
-Graeme Sloan,Graeme Sloan,PERSON,0.32954545454545453,0.4401515151515151,en,1
-Ariana Gran,Ariana Gran,PERSON,0.0,0.0,en,1
-David Furnish,David Furnish,PERSON,0.18,0.7,en,1
-Harry Styles,Harry Styles,PERSON,-0.004797979797979808,0.5858585858585859,en,1
-Taylor Hill,Taylor Hill,PERSON,0.2337662337662337,0.6649350649350649,en,1
-Nick Finney,Nick Finney,PERSON,-0.1,0.1,en,1
-Olivia Dean,Olivia Dean,PERSON,-0.004797979797979808,0.5858585858585859,en,1
-Mackenzie Davis,Mackenzie Davis,PERSON,0.0,1.0,en,1
-Zara Phillips,Zara Phillips,PERSON,-0.25,0.4,en,1
-Grammy ni,Grammy ni,PERSON,0.8,0.4,en,1
-ALEX WARREN,ALEX WARREN,PERSON,0.13636363636363635,0.5,en,1
-Roger Ailes,Roger Ailes,PERSON,0.6,1.0,en,1
-Multiplatinum Grammy-Nominated,Multiplatinum Grammy-Nominated,PERSON,0.13636363636363635,0.5,en,1
-Paul Responds,Paul Responds,PERSON,0.0,0.0,en,1
-RAF Donald,RAF Donald,PERSON,0.0,0.0,en,1
-Tee Higgins,Tee Higgins,PERSON,0.0,0.0,en,1
-Saquon Barkley,Saquon Barkley,PERSON,0.0,0.0,en,1
-Jayden Daniels,Jayden Daniels,PERSON,-0.012500000000000011,0.7125,en,1
-Bella Mir,Bella Mir,PERSON,0.0,0.0,en,1
-Skye Newman,Skye Newman,PERSON,0.18,0.7,en,1
-Elton John,Elton John,PERSON,0.0,0.0,en,1
-Ishqa Ishqa,Ishqa Ishqa,PERSON,0.0,0.0,en,1
+Kayla ⁠⁠Harrison,Kayla ⁠⁠Harrison,PERSON,0.0,0.0,en,1
 Au Revoir,Au Revoir,PERSON,0.0,0.0,en,1
-Blake L,Blake L,PERSON,0.1875,0.3601190476190476,en,1
-Lerone Mu,Lerone Mu,PERSON,0.0,0.0,en,1
+Steve Kornacki,Steve Kornacki,PERSON,0.0,0.0,en,1
+Jason Davis,Jason Davis,PERSON,0.13636363636363635,0.45454545454545453,en,1
+Kaya Harrison,Kaya Harrison,PERSON,0.0625,0.5,en,1
+Stephen Thompson,Stephen Thompson,PERSON,0.5,1.0,en,1
+pokeMMA Junkie Gane,pokeMMA Junkie Gane,PERSON,0.1503968253968254,0.255952380952381,en,1
+Joe Burrow,Joe Burrow,PERSON,0.5,0.5,en,1
+Tommy McMillen,Tommy McMillen,PERSON,0.0,0.5,en,1
+Terrance Chatman,Terrance Chatman,PERSON,-0.1,0.4,en,1
+Team Khabib,Team Khabib,PERSON,-0.041666666666666664,0.3138888888888889,en,1
+Kevin Holland,Kevin Holland,PERSON,0.0,0.0,en,1
+Bia Mesquita,Bia Mesquita,PERSON,0.0,0.0,en,1
+Steve Holland’s,Steve Holland’s,PERSON,0.0,0.0,en,1
 Steve Wynn,Steve Wynn,PERSON,-0.05,0.175,en,1
+Steve Holland,Steve Holland,PERSON,0.0,0.0,en,1
 Isaac Perlmutter,Isaac Perlmutter,PERSON,-0.05,0.175,en,1
-Lily Collins,Lily Collins,PERSON,0.5499999999999999,0.6666666666666666,en,1
-Dylan Duffy,Dylan Duffy,PERSON,0.15833333333333333,0.425,en,1
-Diminishing Donald,Diminishing Donald,PERSON,0.0,0.0,en,1
-Diana Unheardis,Diana Unheardis,PERSON,0.19999999999999998,0.4166666666666667,en,1
+Ishqa Ishqa,Ishqa Ishqa,PERSON,0.0,0.0,en,1
+Pinocchio Pat,Pinocchio Pat,PERSON,0.0,0.0,en,1
 gapMMA Fighting,gapMMA Fighting,PERSON,0.11666666666666665,0.4888888888888889,en,1
 Grant Dawson,Grant Dawson,PERSON,0.5,0.5,en,1
+Qatar KO,Qatar KO,PERSON,0.0,0.0,en,1
+Aljamain Sterling,Aljamain Sterling,PERSON,0.0,0.0,en,1
 Inde Navarrette,Inde Navarrette,PERSON,0.4666666666666666,0.7444444444444445,en,1
-Ed Mulholland,Ed Mulholland,PERSON,0.0,0.0,en,1
-maun vrat,maun vrat,PERSON,0.0,0.0,en,1
-McNally Jackson,McNally Jackson,PERSON,-0.5,0.5,en,1
-Diana Unheard,Diana Unheard,PERSON,0.3,0.5,en,1
-Maika Monroe,Maika Monroe,PERSON,0.1875,0.30833333333333335,en,1
-Kimberley Guilfoyle,Kimberley Guilfoyle,PERSON,0.0,0.1,en,1
-Amazon MGM’s,Amazon MGM’s,PERSON,0.03333333333333333,0.49333333333333335,en,1
-Rohinton Fali,Rohinton Fali,PERSON,-0.11666666666666667,0.26666666666666666,en,1
-MAGA Allies,MAGA Allies,PERSON,0.0,0.0,en,1
-Rosie Huntington-Whiteley,Rosie Huntington-Whiteley,PERSON,0.0,0.375,en,1
-Emma Thynn,Emma Thynn,PERSON,0.0,0.0,en,1
-Scott McClellan,Scott McClellan,PERSON,-0.7,0.8,en,1
-George W Bush,George W Bush,PERSON,-0.7,0.8,en,1
-Melissa Crode,Melissa Crode,PERSON,0.4,0.375,en,1
-Pam Abdy,Pam Abdy,PERSON,0.5,0.9,en,1
-the Duchess of Sussex,the Duchess of Sussex,PERSON,0.0,0.0,en,1
-Julia Demaree Nikhinson,Julia Demaree Nikhinson,PERSON,-0.0851851851851852,0.12962962962962965,en,1
-David Remnick,David Remnick,PERSON,-0.037500000000000006,0.18333333333333335,en,1
-Natalia Silva,Natalia Silva,PERSON,0.13636363636363635,0.45454545454545453,en,1
-Cesar Almeid,Cesar Almeid,PERSON,0.0,0.0,en,1
-Wang Cong,Wang Cong,PERSON,0.35,0.55,en,1
-Alejandro G Iñ,Alejandro G Iñ,PERSON,0.0,0.0,en,1
-Diana MasterClass,Diana MasterClass,PERSON,0.0,0.0,en,1
-Open Blouse,Open Blouse,PERSON,-0.25,0.75,en,1
+Hasan Piker,Hasan Piker,PERSON,0.0,0.0,en,1
 Volk Vs,Volk Vs,PERSON,0.20833333333333331,0.3333333333333333,en,1
-Tom Barrack,Tom Barrack,PERSON,0.0,0.0,en,1
-Aung San Suu,Aung San Suu,PERSON,0.0,0.0,en,1
-Greece Guilfoyle,Greece Guilfoyle,PERSON,-0.1,0.1,en,1
-Diana Spencer,Diana Spencer,PERSON,-0.375,0.375,en,1
-Shakur Stevenson,Shakur Stevenson,PERSON,0.0,0.0,en,1
-Zach Bar,Zach Bar,PERSON,0.0,0.0,en,1
-Andrew Morton,Andrew Morton,PERSON,-0.35,0.6499999999999999,en,1
-Charles Relationship,Charles Relationship,PERSON,0.0,0.0,en,1
-Filmmaker Alejand,Filmmaker Alejand,PERSON,-0.12281746031746033,0.26031746031746034,en,1
-The Sultan,The Sultan,PERSON,0.375,0.41666666666666663,en,1
-Myanmars Aung San Suu Kyi,Myanmars Aung San Suu Kyi,PERSON,0.25,0.3333333333333333,en,1
+Yoel Romer,Yoel Romer,PERSON,0.0,0.0,en,1
+Eliza Coupe,Eliza Coupe,PERSON,1.0,0.3,en,1
 Haitham bin Tarik Al Said,Haitham bin Tarik Al Said,PERSON,0.525,0.6166666666666667,en,1
-Paul St-Pierre Plamondon,Paul St-Pierre Plamondon,PERSON,0.13636363636363635,0.45454545454545453,en,1
-Manon Jeannotte,Manon Jeannotte,PERSON,0.0,0.0,en,1
-Chris Martin,Chris Martin,PERSON,0.3989177489177489,0.5452380952380952,en,1
-Mario Talarico,Mario Talarico,PERSON,0.0,0.0625,en,1
-Murali Swaminathan,Murali Swaminathan,PERSON,0.0,0.0,en,1
-Nay Pyi Taw,Nay Pyi Taw,PERSON,0.3,0.9,en,1
-Aung Sang Suu Kyi,Aung Sang Suu Kyi,PERSON,0.0,0.0,en,1
-Nicole Oresme,Nicole Oresme,PERSON,0.05,0.2,en,1
-RAF 14,RAF 14,PERSON,0.0,0.0,en,1
-George Northwood,George Northwood,PERSON,0.4,0.3,en,1
-Tom Williams,Tom Williams,PERSON,0.04545454545454545,0.15151515151515152,en,1
-Via Carota,Via Carota,PERSON,0.20757575757575755,0.5681818181818182,en,1
-Meghan Are,Meghan Are,PERSON,0.0,0.0,en,1
+Myanmars Aung San Suu Kyi,Myanmars Aung San Suu Kyi,PERSON,0.25,0.3333333333333333,en,1
+The Sultan,The Sultan,PERSON,0.375,0.41666666666666663,en,1
+Naomie Harris,Naomie Harris,PERSON,0.0,0.0,en,1
+Charles Relationship,Charles Relationship,PERSON,0.0,0.0,en,1
+Zach Baron,Zach Baron,PERSON,0.0,0.0,en,1
+Zach Bar,Zach Bar,PERSON,0.0,0.0,en,1
+Trump‘s AI,Trump‘s AI,PERSON,-0.425,0.575,en,1
+Eric Villency,Eric Villency,PERSON,0.0,0.3416666666666666,en,1
+Don Jr,Don Jr,PERSON,0.0,0.3416666666666666,en,1
+Vanessa Trump,Vanessa Trump,PERSON,0.0,0.3416666666666666,en,1
+Kimberley Guilfoyle’s,Kimberley Guilfoyle’s,PERSON,0.0,0.0,en,1
+Elie Saab,Elie Saab,PERSON,0.0,0.0,en,1
+Frank Bisignano,Frank Bisignano,PERSON,0.0,0.0,en,1
+Nina Olson,Nina Olson,PERSON,0.0,0.0,en,1
+Lerone Murphy,Lerone Murphy,PERSON,0.26666666666666666,0.4666666666666666,en,1
+Trump Fired,Trump Fired,PERSON,0.0,0.0,en,1
+Prophet Muhammad,Prophet Muhammad,PERSON,0.0,0.0,en,1
+Countess Spencer,Countess Spencer,PERSON,-0.08181818181818182,0.5272727272727272,en,1
+Lady Anne Glenconner,Lady Anne Glenconner,PERSON,-0.08181818181818182,0.5272727272727272,en,1
+Volkanovski v Lopes,Volkanovski v Lopes,PERSON,0.0,0.0,en,1
+Evloev & Yan,Evloev & Yan,PERSON,0.0,0.0,en,1
 Acid Raine,Acid Raine,PERSON,0.0,0.0,en,1
+Georges St-Pierre,Georges St-Pierre,PERSON,0.9,0.875,en,1
 Lady Glenconner,Lady Glenconner,PERSON,0.0,0.0,en,1
 MMA Legend,MMA Legend,PERSON,0.0,0.0,en,1
 Lazarus Rising,Lazarus Rising,PERSON,0.317948717948718,0.3871794871794872,en,1
-Tony Gilroy,Tony Gilroy,PERSON,0.13428030303030303,0.7219696969696969,en,1
-Bellator cham,Bellator cham,PERSON,0.0,0.0,en,1
-Charles Dickens,Charles Dickens,PERSON,-0.2,0.1,en,1
-Eliza Coupe,Eliza Coupe,PERSON,1.0,0.3,en,1
-Abigail Spencer,Abigail Spencer,PERSON,1.0,0.3,en,1
-Josh Charles,Josh Charles,PERSON,1.0,0.3,en,1
-Aaron Schwartz,Aaron Schwartz,PERSON,0.0,0.0,en,1
-Brian Rolapp,Brian Rolapp,PERSON,0.21666666666666665,0.49166666666666664,en,1
-Inuk Elder,Inuk Elder,PERSON,0.8,1.0,en,1
-Claire Davidson,Claire Davidson,PERSON,0.016666666666666677,0.18333333333333335,en,1
-Crawfords Hot Onesinterview,Crawfords Hot Onesinterview,PERSON,0.3125,0.4625,en,1
-Dickie Arbiter,Dickie Arbiter,PERSON,0.0,0.0,en,1
-Demetrius Johnson,Demetrius Johnson,PERSON,0.0,0.0,en,1
-Lady Anne Glenconner,Lady Anne Glenconner,PERSON,-0.08181818181818182,0.5272727272727272,en,1
-Countess Spencer,Countess Spencer,PERSON,-0.08181818181818182,0.5272727272727272,en,1
-Ella Langleys Choosin,Ella Langleys Choosin,PERSON,0.0,0.0,en,1
-Maycee Barber,Maycee Barber,PERSON,-0.0625,0.1875,en,1
-Russias Ryazan,Russias Ryazan,PERSON,0.05,0.31666666666666665,en,1
-JOANNE MCNALLY,JOANNE MCNALLY,PERSON,0.016666666666666666,0.03333333333333333,en,1
-Joanne McNally,Joanne McNally,PERSON,0.0,0.0,en,1
-Kayla Harrison Slams,Kayla Harrison Slams,PERSON,0.03333333333333332,0.6333333333333333,en,1
-Hoon Lee,Hoon Lee,PERSON,0.10416666666666669,0.6,en,1
-Bruce Buffer Slams,Bruce Buffer Slams,PERSON,0.275,0.475,en,1
-Ruth Marcus,Ruth Marcus,PERSON,0.0,0.0,en,1
-Kyle Chandler,Kyle Chandler,PERSON,0.10416666666666669,0.6,en,1
-Nina Olson,Nina Olson,PERSON,0.0,0.0,en,1
-Jack Lowden,Jack Lowden,PERSON,0.13809523809523808,0.6238095238095238,en,1
+Paul St-Pierre Plamondon,Paul St-Pierre Plamondon,PERSON,0.13636363636363635,0.45454545454545453,en,1
+Manon Jeannotte,Manon Jeannotte,PERSON,0.0,0.0,en,1
 Gary Oldman,Gary Oldman,PERSON,0.13809523809523808,0.6238095238095238,en,1
-Naomie Harris,Naomie Harris,PERSON,0.0,0.0,en,1
-Johnson th,Johnson th,PERSON,-0.02121212121212122,0.5333333333333333,en,1
-Trump‘s AI,Trump‘s AI,PERSON,-0.425,0.575,en,1
-Ashley Avignone,Ashley Avignone,PERSON,0.0,0.0,en,1
-Frank Bisignano,Frank Bisignano,PERSON,0.0,0.0,en,1
-Shazia Ilmi,Shazia Ilmi,PERSON,0.25,0.35,en,1
+Joanne McNally,Joanne McNally,PERSON,0.0,0.0,en,1
+George Northwood,George Northwood,PERSON,0.4,0.3,en,1
+Tom Williams,Tom Williams,PERSON,0.04545454545454545,0.15151515151515152,en,1
+Cesar Almeid,Cesar Almeid,PERSON,0.0,0.0,en,1
+Meghan Are,Meghan Are,PERSON,0.0,0.0,en,1
+Russias Ryazan,Russias Ryazan,PERSON,0.05,0.31666666666666665,en,1
+David Remnick,David Remnick,PERSON,-0.037500000000000006,0.18333333333333335,en,1
+Julia Demaree Nikhinson,Julia Demaree Nikhinson,PERSON,-0.0851851851851852,0.12962962962962965,en,1
+the Duchess of Sussex,the Duchess of Sussex,PERSON,0.0,0.0,en,1
+JOANNE MCNALLY,JOANNE MCNALLY,PERSON,0.016666666666666666,0.03333333333333333,en,1
+Melissa Crode,Melissa Crode,PERSON,0.4,0.375,en,1
+George W Bush,George W Bush,PERSON,-0.7,0.8,en,1
+Scott McClellan,Scott McClellan,PERSON,-0.7,0.8,en,1
+Emma Thynn,Emma Thynn,PERSON,0.0,0.0,en,1
+Mario Talarico,Mario Talarico,PERSON,0.0,0.0625,en,1
+Bruce Buffer Slams,Bruce Buffer Slams,PERSON,0.275,0.475,en,1
+MAGA Allies,MAGA Allies,PERSON,0.0,0.0,en,1
+Tom Barrack,Tom Barrack,PERSON,0.0,0.0,en,1
+Ruth Marcus,Ruth Marcus,PERSON,0.0,0.0,en,1
+Aung San Suu,Aung San Suu,PERSON,0.0,0.0,en,1
+Maycee Barber,Maycee Barber,PERSON,-0.0625,0.1875,en,1
+Diana Spencer,Diana Spencer,PERSON,-0.375,0.375,en,1
+RAF 14,RAF 14,PERSON,0.0,0.0,en,1
+Nicole Oresme,Nicole Oresme,PERSON,0.05,0.2,en,1
+Aung Sang Suu Kyi,Aung Sang Suu Kyi,PERSON,0.0,0.0,en,1
+Nay Pyi Taw,Nay Pyi Taw,PERSON,0.3,0.9,en,1
+Jack Lowden,Jack Lowden,PERSON,0.13809523809523808,0.6238095238095238,en,1
+Charles Dickens,Charles Dickens,PERSON,-0.2,0.1,en,1
+Nick Diaz,Nick Diaz,PERSON,0.0,0.1,en,1
+Tye Ruotolo,Tye Ruotolo,PERSON,0.125,0.23958333333333334,en,1
+Strickland def,Strickland def,PERSON,0.35,0.55,en,1
+Kalle Sauerland,Kalle Sauerland,PERSON,0.125,0.16666666666666666,en,1
+Matchroom Boxing’s,Matchroom Boxing’s,PERSON,0.0,0.0,en,1
+Imavov ne,Imavov ne,PERSON,-0.1,0.4,en,1
+Canelo Alvarez,Canelo Alvarez,PERSON,0.125,0.875,en,1
+the Prophet Muhammad h,the Prophet Muhammad h,PERSON,-0.2555555555555556,0.49444444444444446,en,1
+the Prophet,the Prophet,PERSON,-0.2555555555555556,0.49444444444444446,en,1
+Cody Thicknesse,Cody Thicknesse,PERSON,-0.15000000000000002,0.8,en,1
+Lauren Tsai,Lauren Tsai,PERSON,0.09659090909090909,0.4386363636363636,en,1
+Hideo Kojima,Hideo Kojima,PERSON,0.09659090909090909,0.4386363636363636,en,1
+Lily Coleman,Lily Coleman,PERSON,0.0,0.0,en,1
+Alex Pereria,Alex Pereria,PERSON,0.04545454545454545,0.15151515151515152,en,1
+Makhachev wil,Makhachev wil,PERSON,0.17857142857142858,0.4142857142857143,en,1
+Julius Walker,Julius Walker,PERSON,0.0,0.0,en,1
+– Erik ten Hag takes brutal,– Erik ten Hag takes brutal,PERSON,-0.4375,0.5,en,1
+Marcos “Parrumpa,Marcos “Parrumpa,PERSON,0.125,0.625,en,1
+Man United,Man United,PERSON,0.2,0.2,en,1
+Nicki Minaj,Nicki Minaj,PERSON,0.0,0.0,en,1
+Mike Malott,Mike Malott,PERSON,0.25,0.75,en,1
+Erik ten Hag,Erik ten Hag,PERSON,0.0,0.0,en,1
+Jean-Paul Lebosnoyani,Jean-Paul Lebosnoyani,PERSON,0.16,0.5399999999999999,en,1
+Lovecraftian dread,Lovecraftian dread,PERSON,0.0,0.0,en,1
+Stephen King,Stephen King,PERSON,0.2815656565656566,0.6654040404040403,en,1
+Terence Cra,Terence Cra,PERSON,1.0,0.9,en,1
+Jai Opet,Jai Opet,PERSON,0.0,0.0,en,1
+Stephen King Movie,Stephen King Movie,PERSON,0.5681818181818181,0.7272727272727273,en,1
+Diana MasterClass,Diana MasterClass,PERSON,0.0,0.0,en,1
+Robert Langdon,Robert Langdon,PERSON,0.2888888888888889,0.4777777777777778,en,1
+Rubio Grow,Rubio Grow,PERSON,0.0,0.0,en,1
+Cristian Nogueira,Cristian Nogueira,PERSON,0.3333333333333333,0.5,en,1
+Revealing Life Lesson,Revealing Life Lesson,PERSON,0.19999999999999998,0.6666666666666666,en,1
+Inuk Elder,Inuk Elder,PERSON,0.8,1.0,en,1
+Farid Basharat,Farid Basharat,PERSON,0.8,0.4,en,1
+John Garz,John Garz,PERSON,0.8,0.4,en,1
+Kyle Marley,Kyle Marley,PERSON,0.3333333333333333,0.41666666666666663,en,1
+Thomas Markle,Thomas Markle,PERSON,-0.3833333333333333,0.6277777777777778,en,1
+Abigail Spencer,Abigail Spencer,PERSON,1.0,0.3,en,1
+Alvaro Colmenero,Alvaro Colmenero,PERSON,-0.225,0.175,en,1
+Dagestani wou,Dagestani wou,PERSON,-0.225,0.175,en,1
+Tsarukyan Slaps,Tsarukyan Slaps,PERSON,0.0,0.0,en,1
+Josh Charles,Josh Charles,PERSON,1.0,0.3,en,1
+MMA hisory,MMA hisory,PERSON,0.4222222222222223,0.4777777777777778,en,1
+Aaron Schwartz,Aaron Schwartz,PERSON,0.0,0.0,en,1
+RAF Win,RAF Win,PERSON,0.8,0.4,en,1
+Dickie Arbiter,Dickie Arbiter,PERSON,0.0,0.0,en,1
+Jero Guerra,Jero Guerra,PERSON,0.03409090909090909,0.1875,en,1
+Demetrius Johnson,Demetrius Johnson,PERSON,0.0,0.0,en,1
+Greece Guilfoyle,Greece Guilfoyle,PERSON,-0.1,0.1,en,1
+Kimberley Guilfoyle,Kimberley Guilfoyle,PERSON,0.0,0.1,en,1
+Tyriq Withers,Tyriq Withers,PERSON,0.1875,0.30833333333333335,en,1
+James Boutique,James Boutique,PERSON,0.0,0.0,en,1
+Louis Vuitton,Louis Vuitton,PERSON,-0.05555555555555556,0.29444444444444445,en,1
+Hermes Birkin,Hermes Birkin,PERSON,-0.05555555555555556,0.29444444444444445,en,1
+Prates & Morales,Prates & Morales,PERSON,0.0,0.0,en,1
+Maika Monroe,Maika Monroe,PERSON,0.1875,0.30833333333333335,en,1
+MMA pound,MMA pound,PERSON,-0.6666666666666666,1.0,en,1
+Brenda Song’s,Brenda Song’s,PERSON,0.5,0.6,en,1
+Renato Mo,Renato Mo,PERSON,0.16666666666666666,0.3333333333333333,en,1
+Mackenzie Davis,Mackenzie Davis,PERSON,0.0,1.0,en,1
