@@ -1,17 +1,18 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Yaroslav Amosov',en,unknown,#111111,#111111,2,0.607826812940
+'Yaroslav Amosov',en,unknown,#111111,#111111,3,0.648877798272
 'Amanda Nunes',en,unknown,#111111,#111111,2,0.607490848687
 'Kevin Vallejos',en,unknown,#111111,#111111,2,0.604699015653
 'Navajo Stirling',en,unknown,#111111,#111111,3,0.534231043352
+'Ian Machado Garry',en,unknown,#111111,#111111,3,0.511194188682
 'Donald Trump',en,USA,#18e8e8,#18e8e8,3,0.511000598264
 'Teddy Riner',en,unknown,#111111,#111111,2,0.509970087978
 'Josh Hokit',en,unknown,#111111,#111111,3,0.508980995480
 'David Lisnard',en,unknown,#111111,#111111,2,0.507950646444
 'Robert Pattinson',en,unknown,#111111,#111111,2,0.507868630233
 'Kayla Harrison',en,unknown,#111111,#111111,3,0.506611766157
+'Ian Garry',en,unknown,#111111,#111111,2,0.506022164784
 'Dominique de Villepin',en,unknown,#111111,#111111,2,0.504056660170
-'Ian Machado Garry',en,unknown,#111111,#111111,3,0.501841101905
-'Dana White',en,USA,#18e8e8,#18e8e8,3,0.501719272231
+'Dana White',en,USA,#18e8e8,#18e8e8,3,0.502351820728
 'Merab Dvalishvili',en,unknown,#111111,#111111,3,0.499873550709
 'Joe Rogan',en,unknown,#111111,#111111,3,0.499565371613
 'Daniel Cormier',en,unknown,#111111,#111111,2,0.498523673523
@@ -21,7 +22,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Ilia Topuria',en,unknown,#111111,#111111,3,0.496778228811
 'Philippe Brun',en,unknown,#111111,#111111,2,0.496400140450
 'Alex Pereira',en,unknown,#111111,#111111,3,0.496155844852
-'Ian Garry',en,unknown,#111111,#111111,2,0.495867345746
 'Kash Patel',en,unknown,#111111,#111111,3,0.495624935477
 'Sean Strickland',en,unknown,#111111,#111111,3,0.495292155935
 'Kendall Jenner',en,unknown,#111111,#111111,3,0.495226292857
@@ -55,6 +55,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Corey Lewandowski',en,unknown,#111111,#111111,3,0.491288788094
 'Kamaru Usman',en,unknown,#111111,#111111,3,0.491285960797
 'Epstein Files',en,unknown,#111111,#111111,3,0.491273641442
+'Islam Makhachev',en,unknown,#111111,#111111,3,0.491217439208
 'Swan Song',en,unknown,#111111,#111111,3,0.490761314292
 'Mark Twain',en,unknown,#111111,#111111,3,0.490715845452
 'Travis Kelce',en,USA,#18e8e8,#18e8e8,3,0.490382300233
@@ -63,7 +64,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Anne Hathaway',en,USA,#18e8e8,#18e8e8,3,0.490058869337
 'Cheryl Hines',en,USA,#18e8e8,#18e8e8,3,0.490015636867
 'Léa Salamé',en,unknown,#111111,#111111,1,0.489998206091
-'Islam Makhachev',en,unknown,#111111,#111111,3,0.489906454756
 'Khamzat Chimaev',en,unknown,#111111,#111111,3,0.489757664791
 'Bari Weiss',en,unknown,#111111,#111111,3,0.489755976944
 'Magomed Ankalaev',en,unknown,#111111,#111111,3,0.489721606371
@@ -86,10 +86,10 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'James Talarico',en,unknown,#111111,#111111,2,0.486951352790
 'Steve Bannon',en,unknown,#111111,#111111,3,0.486709120235
 'Stephen Miller',en,unknown,#111111,#111111,3,0.486479620040
+'Charles Oliveira',en,unknown,#111111,#111111,3,0.486392657679
 'Jim Himes',en,unknown,#111111,#111111,3,0.486188023248
 'Andrew Mountbatten-Windsor',en,unknown,#111111,#111111,3,0.486174034869
 'Salahdine Parnasse',en,unknown,#111111,#111111,3,0.485874754394
-'Charles Oliveira',en,unknown,#111111,#111111,3,0.485728167868
 'Movsar Evloev',en,unknown,#111111,#111111,3,0.485667715801
 'Alex Pretti',en,unknown,#111111,#111111,3,0.485590182211
 'Jeffrey Epstein',en,USA,#18e8e8,#18e8e8,3,0.485517334083
@@ -136,6 +136,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Mojtaba Khamenei',en,unknown,#111111,#111111,2,0.480345393208
 'Carlos Prates',en,unknown,#111111,#111111,3,0.480258252617
 'John Fetterman',en,USA,#18e8e8,#18e8e8,3,0.480253675739
+'Michael Morales',en,unknown,#111111,#111111,3,0.480168070899
 'Prince Andrew',en,UK,#e838e8,#e838e8,3,0.480166233077
 'Alexandria Ocasio-Cortez',en,unknown,#111111,#111111,3,0.480023663177
 'David Lowery',en,unknown,#111111,#111111,1,0.479944310799
@@ -147,12 +148,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Chris Van Hollen',en,unknown,#111111,#111111,3,0.479324789977
 'Kevin Spacey',en,unknown,#111111,#111111,3,0.479066381072
 'Sara Haines',en,USA,#18e8e8,#18e8e8,3,0.478877661763
+'Conor McGregor',en,unknown,#111111,#111111,3,0.478830740530
 'Prince Philip',en,unknown,#111111,#111111,3,0.478815553888
-'Michael Morales',en,unknown,#111111,#111111,3,0.478812851814
 'Jack White',en,unknown,#111111,#111111,3,0.478701785726
 'Renee Good',en,unknown,#111111,#111111,3,0.478581676762
 'Tom Cotton',en,unknown,#111111,#111111,3,0.478562781825
-'Conor McGregor',en,unknown,#111111,#111111,3,0.478151135597
 'Jill Biden',en,USA,#18e8e8,#18e8e8,3,0.477944770446
 'Craig Melvin',en,unknown,#111111,#111111,3,0.477836344127
 'Sanae Takaichi',en,Japan,#aa9933,#aa9933,2,0.477693943589
@@ -268,11 +268,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Emily Blunt',en,UK,#e838e8,#e838e8,3,0.462329428308
 'Mateusz Gamrot',en,unknown,#111111,#111111,1,0.462066774827
 'Mark Kelly',en,unknown,#111111,#111111,3,0.461984916842
+'Diego Lopes',en,unknown,#111111,#111111,3,0.461899008186
 'Fabrice Aidan',en,unknown,#111111,#111111,2,0.461890134718
 'Herb Dean',en,unknown,#111111,#111111,2,0.461739232805
 'Scooter Braun',en,unknown,#111111,#111111,3,0.461563922751
 'James Van Der Beek',en,unknown,#111111,#111111,3,0.461462107813
-'Diego Lopes',en,unknown,#111111,#111111,3,0.461185660319
 'Nick Bilton',en,unknown,#111111,#111111,3,0.461159612606
 'Peter Magyar',en,Ungarn,#33aa99,#33aa99,3,0.460984462736
 'Bronny James',en,USA,#18e8e8,#18e8e8,3,0.460857754997
@@ -425,11 +425,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Meryl Streep',en,USA,#18e8e8,#18e8e8,3,0.437851140986
 'Katie Couric',en,unknown,#111111,#111111,2,0.437753294414
 'Philippe Aghion',en,Frankreich,#e8e808,#e8e808,2,0.437522067405
+'Sean Brady',en,unknown,#111111,#111111,3,0.436985168143
 'Andrew Cuomo',en,USA,#18e8e8,#18e8e8,3,0.436746093930
 'George Staines',en,unknown,#111111,#111111,2,0.436743493287
 'Callum Turner',en,UK,#e838e8,#e838e8,2,0.436457947329
 'Kamilla Cardoso',en,Brasilien,#58e838,#58e838,2,0.436438180436
-'Sean Brady',en,unknown,#111111,#111111,3,0.436222592982
 'John M. Martinis',en,USA,#18e8e8,#18e8e8,3,0.436055757503
 'Colleen Hoover',en,unknown,#111111,#111111,3,0.435811359987
 'Robert Kennedy',en,USA,#18e8e8,#18e8e8,3,0.435681864275
