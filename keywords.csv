@@ -1,8 +1,8 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Eugene Bareman',en,unknown,#111111,#111111,2,0.609995609572
-'Israel Adesanya',en,unknown,#111111,#111111,2,0.607525813549
+'Israel Adesanya',en,unknown,#111111,#111111,2,0.612991887042
 'Kevin Vallejos',en,unknown,#111111,#111111,2,0.604699015653
 'Jiri Prochazka',en,unknown,#111111,#111111,2,0.603691490450
+'Eugene Bareman',en,unknown,#111111,#111111,3,0.598297333136
 'Amanda Nunes',en,unknown,#111111,#111111,3,0.576590492833
 'Yaroslav Amosov',en,unknown,#111111,#111111,3,0.565589317622
 'Navajo Stirling',en,unknown,#111111,#111111,3,0.534231043352
@@ -24,11 +24,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Jake Paul',en,USA,#18e8e8,#18e8e8,3,0.498277334993
 'Jimmy Kimmel',en,USA,#18e8e8,#18e8e8,3,0.497567021085
 'Todd Blanche',en,unknown,#111111,#111111,3,0.497136465414
+'Alex Pereira',en,unknown,#111111,#111111,3,0.496799508911
 'Ilia Topuria',en,unknown,#111111,#111111,3,0.496778228811
 'Philippe Brun',en,unknown,#111111,#111111,2,0.496400140450
-'Alex Pereira',en,unknown,#111111,#111111,3,0.496155844852
+'Sean Strickland',en,unknown,#111111,#111111,3,0.495937545512
 'Kash Patel',en,unknown,#111111,#111111,3,0.495624935477
-'Sean Strickland',en,unknown,#111111,#111111,3,0.495292155935
 'Kendall Jenner',en,unknown,#111111,#111111,3,0.495226292857
 'Javier Bardem',en,unknown,#111111,#111111,3,0.494771227508
 'Chris Cuomo',en,unknown,#111111,#111111,3,0.494623456193
@@ -187,12 +187,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'James Bond',en,unknown,#111111,#111111,3,0.472996566565
 'Ken Paxton',en,unknown,#111111,#111111,3,0.472799091477
 'Nicolas Maduro',en,unknown,#111111,#111111,3,0.472491954629
+'Carlos Ulberg',en,unknown,#111111,#111111,3,0.472294739995
 'Tulsi Gabbard',en,unknown,#111111,#111111,3,0.472227246832
 'Kendrick Lamar',en,USA,#18e8e8,#18e8e8,2,0.471899264127
 'Alexander Yui',en,unknown,#111111,#111111,2,0.471814581916
 'Bill Pulte',en,unknown,#111111,#111111,3,0.471800976230
 'Nancy Pelosi',en,unknown,#111111,#111111,3,0.471610063900
-'Carlos Ulberg',en,unknown,#111111,#111111,3,0.471602089884
 'Nancy Guthrie',en,unknown,#111111,#111111,3,0.471425406817
 'Jean Carroll',en,USA,#18e8e8,#18e8e8,3,0.471348505285
 'Tom Brady',en,USA,#18e8e8,#18e8e8,3,0.471094247746
@@ -360,6 +360,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Khabib Nurmagomedov',en,unknown,#111111,#111111,2,0.447265901338
 'Keith Kellogg',en,USA,#18e8e8,#18e8e8,3,0.447077006330
 'Martin Scorsese',en,USA,#18e8e8,#18e8e8,3,0.446514175256
+'Henry Cejudo',en,unknown,#111111,#111111,2,0.446495801977
 'Laurent Nuñez',en,Frankreich,#e8e808,#e8e808,2,0.446271192595
 'Camilla',en,UK,#e838e8,#e838e8,3,0.446161914345
 'Nicola Peltz',en,USA,#18e8e8,#18e8e8,3,0.446126918982
@@ -367,7 +368,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Buckingham Palace',en,unknown,#111111,#111111,3,0.446084840098
 'Sergei Pavlovich',en,unknown,#111111,#111111,3,0.445983168690
 'Jimmy Fallon',en,unknown,#111111,#111111,3,0.445904536738
-'Henry Cejudo',en,unknown,#111111,#111111,2,0.445751943958
 'Michel Devoret',en,Frankreich,#e8e808,#e8e808,2,0.445699203144
 'Castel Gandolfo',en,Vatikan,#58b8e8,#58b8e8,2,0.445549925097
 'Don Lemon',en,USA,#18e8e8,#18e8e8,3,0.445531803027
