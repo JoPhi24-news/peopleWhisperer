@@ -1,11 +1,11 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Jiri Prochazka',en,unknown,#111111,#111111,2,0.604986463646
 'Eugene Bareman',en,unknown,#111111,#111111,3,0.598740046201
 'Kevin Vallejos',en,unknown,#111111,#111111,3,0.588354773809
 'Amanda Nunes',en,unknown,#111111,#111111,3,0.576590492833
 'Israel Adesanya',en,unknown,#111111,#111111,3,0.574093595000
 'Yaroslav Amosov',en,unknown,#111111,#111111,3,0.566600072916
-'Navajo Stirling',en,unknown,#111111,#111111,3,0.535365365746
+'Jiri Prochazka',en,unknown,#111111,#111111,2,0.551008970917
+'Navajo Stirling',en,unknown,#111111,#111111,3,0.536495187781
 'Kayla Harrison',en,unknown,#111111,#111111,3,0.526520326060
 'Josh Hokit',en,unknown,#111111,#111111,3,0.518722975799
 'Ian Machado Garry',en,unknown,#111111,#111111,3,0.514857597200
@@ -16,8 +16,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Robert Pattinson',en,unknown,#111111,#111111,2,0.507868630233
 'Dana White',en,USA,#18e8e8,#18e8e8,3,0.506120661051
 'Dominique de Villepin',en,unknown,#111111,#111111,2,0.504056660170
+'Ciryl Gane',en,unknown,#111111,#111111,2,0.501732145906
 'Jacques Chirac',en,unknown,#111111,#111111,2,0.501216087929
-'Ciryl Gane',en,unknown,#111111,#111111,2,0.501098356838
 'Merab Dvalishvili',en,unknown,#111111,#111111,3,0.500509786932
 'Joe Rogan',en,unknown,#111111,#111111,3,0.500202223578
 'Alex Pereira',en,unknown,#111111,#111111,3,0.499998590483
@@ -62,10 +62,10 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Epstein Files',en,unknown,#111111,#111111,3,0.491273641442
 'Islam Makhachev',en,unknown,#111111,#111111,3,0.491217439208
 'Dricus Du Plessis',en,unknown,#111111,#111111,2,0.490862516094
+'Justin Gaethje',en,unknown,#111111,#111111,3,0.490793385663
 'Swan Song',en,unknown,#111111,#111111,3,0.490761314292
 'Mark Twain',en,unknown,#111111,#111111,3,0.490715845452
 'Travis Kelce',en,USA,#18e8e8,#18e8e8,3,0.490382300233
-'Justin Gaethje',en,unknown,#111111,#111111,3,0.490137700049
 'Viktor Orban',en,unknown,#111111,#111111,2,0.490122426706
 'Anne Hathaway',en,USA,#18e8e8,#18e8e8,3,0.490058869337
 'Cheryl Hines',en,USA,#18e8e8,#18e8e8,3,0.490015636867
@@ -127,12 +127,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Max Holloway',en,unknown,#111111,#111111,3,0.482026249031
 'Nanon Williams',en,unknown,#111111,#111111,2,0.481956410626
 'Jamieson Greer',en,unknown,#111111,#111111,3,0.481785795221
+'Tom Aspinall',en,UK,#e838e8,#e838e8,3,0.481693526295
 'Song Yadong',en,unknown,#111111,#111111,3,0.481667663270
 'Andrew Windsor',en,unknown,#111111,#111111,3,0.481372921419
 'Scott Jennings',en,unknown,#111111,#111111,3,0.481256595049
 'Eddie Hearn',en,UK,#e838e8,#e838e8,3,0.481247183176
 'Brendan Allen',en,unknown,#111111,#111111,3,0.481122462018
-'Tom Aspinall',en,UK,#e838e8,#e838e8,3,0.481019641236
 'Harry Met Sally',en,unknown,#111111,#111111,3,0.481012758972
 'Alyssa Farah Griffin',en,USA,#18e8e8,#18e8e8,3,0.480932106814
 'Conor McGregor',en,unknown,#111111,#111111,3,0.480861436267
