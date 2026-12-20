@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Amanda Nunes',en,unknown,#111111,#111111,3,0.576590492833
 'Israel Adesanya',en,unknown,#111111,#111111,3,0.574582885968
 'Yaroslav Amosov',en,unknown,#111111,#111111,3,0.566600072916
 'Jiri Prochazka',en,unknown,#111111,#111111,2,0.551008970917
@@ -67,6 +66,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Mark Twain',en,unknown,#111111,#111111,3,0.490715845452
 'Travis Kelce',en,USA,#18e8e8,#18e8e8,3,0.490382300233
 'Viktor Orban',en,unknown,#111111,#111111,2,0.490122426706
+'Amanda Nunes',en,unknown,#111111,#111111,2,0.490102413908
 'Anne Hathaway',en,USA,#18e8e8,#18e8e8,3,0.490058869337
 'Cheryl Hines',en,USA,#18e8e8,#18e8e8,3,0.490015636867
 'Léa Salamé',en,unknown,#111111,#111111,1,0.489998206091
