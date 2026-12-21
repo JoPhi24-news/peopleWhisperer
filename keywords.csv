@@ -1,8 +1,8 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Jiri Prochazka',en,unknown,#111111,#111111,2,0.551008970917
-'Navajo Stirling',en,unknown,#111111,#111111,3,0.536495187781
+'Navajo Stirling',en,unknown,#111111,#111111,3,0.537620529111
 'Yaroslav Amosov',en,unknown,#111111,#111111,3,0.527471477888
 'Kayla Harrison',en,unknown,#111111,#111111,3,0.526520326060
+'Jiri Prochazka',en,unknown,#111111,#111111,3,0.523309800279
 'Josh Hokit',en,unknown,#111111,#111111,3,0.518722975799
 'Eugene Bareman',en,unknown,#111111,#111111,3,0.518417649271
 'Ian Machado Garry',en,unknown,#111111,#111111,3,0.515463906734
@@ -13,7 +13,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'David Lisnard',en,unknown,#111111,#111111,2,0.507950646444
 'Robert Pattinson',en,unknown,#111111,#111111,2,0.507868630233
 'Dana White',en,USA,#18e8e8,#18e8e8,3,0.506120661051
-'Israel Adesanya',en,unknown,#111111,#111111,3,0.504330148958
+'Israel Adesanya',en,unknown,#111111,#111111,3,0.504957481222
 'Dominique de Villepin',en,unknown,#111111,#111111,2,0.504056660170
 'Ciryl Gane',en,unknown,#111111,#111111,2,0.501732145906
 'Jacques Chirac',en,unknown,#111111,#111111,2,0.501216087929
@@ -180,12 +180,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Denise Kielholtz',en,unknown,#111111,#111111,2,0.474503195310
 'Bill Cassidy',en,unknown,#111111,#111111,3,0.474467943935
 'Zohran Mamdani',en,USA,#18e8e8,#18e8e8,3,0.473954164963
+'Carlos Ulberg',en,unknown,#111111,#111111,3,0.473675906660
 'Thomas Massie',en,unknown,#111111,#111111,3,0.473532197608
 'Prince William',en,UK,#e838e8,#e838e8,3,0.473512022441
 'Nick Reiner',en,unknown,#111111,#111111,3,0.473506801099
 'Penny Green',en,unknown,#111111,#111111,3,0.473146732793
 'James Bond',en,unknown,#111111,#111111,3,0.472996566565
-'Carlos Ulberg',en,unknown,#111111,#111111,3,0.472986011425
 'Ken Paxton',en,unknown,#111111,#111111,3,0.472799091477
 'Nicolas Maduro',en,unknown,#111111,#111111,3,0.472491954629
 'Tulsi Gabbard',en,unknown,#111111,#111111,3,0.472227246832
@@ -417,11 +417,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Jean Silva',en,unknown,#111111,#111111,2,0.439979930482
 'Chelsea Handler',en,USA,#18e8e8,#18e8e8,3,0.439865512574
 'Britney Spears',en,USA,#18e8e8,#18e8e8,3,0.439849052094
+'Dan Hooker',en,unknown,#111111,#111111,3,0.439810035809
 'Phoebe Bridgers',en,USA,#18e8e8,#18e8e8,3,0.439710492123
 'Ali Khamenei',en,unknown,#111111,#111111,3,0.439495604883
 'Omar M. Yaghi',en,USA,#18e8e8,#18e8e8,2,0.439300675000
 'Nicolas Cage',en,unknown,#111111,#111111,3,0.439147312485
-'Dan Hooker',en,unknown,#111111,#111111,3,0.439053009033
 'Shimon Sakaguchi',en,Japan,#aa9933,#aa9933,2,0.439002607419
 'Selena Gomez',en,USA,#18e8e8,#18e8e8,3,0.438857785323
 'James Comer',en,USA,#18e8e8,#18e8e8,3,0.438497313961
