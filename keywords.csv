@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Chris Weidman',en,unknown,#111111,#111111,2,0.616713760166
 'Aljamain Sterling',en,unknown,#111111,#111111,2,0.608098470362
 'Roman Kopylov',en,unknown,#111111,#111111,2,0.605404877431
 'Michael Bisping',en,unknown,#111111,#111111,2,0.605401446518
@@ -8,6 +7,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Kayla Harrison',en,unknown,#111111,#111111,3,0.528266024133
 'Yaroslav Amosov',en,unknown,#111111,#111111,3,0.527471477888
 'Jiri Prochazka',en,unknown,#111111,#111111,3,0.525660578950
+'Chris Weidman',en,unknown,#111111,#111111,1,0.524206951141
 'Josh Hokit',en,unknown,#111111,#111111,3,0.519918977342
 'Ronda Rousey',en,unknown,#111111,#111111,1,0.518792956743
 'Eugene Bareman',en,unknown,#111111,#111111,3,0.518417649271
