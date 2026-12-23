@@ -1,9 +1,9 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Aljamain Sterling',en,unknown,#111111,#111111,2,0.608098470362
 'Roman Kopylov',en,unknown,#111111,#111111,2,0.605404877431
 'Michael Bisping',en,unknown,#111111,#111111,2,0.605401446518
 'Chael Sonnen',en,unknown,#111111,#111111,2,0.603723855301
 'Shara Magomedov',en,unknown,#111111,#111111,2,0.602515131560
+'Aljamain Sterling',en,unknown,#111111,#111111,2,0.590016462990
 'Kayla Harrison',en,unknown,#111111,#111111,3,0.528266024133
 'Yaroslav Amosov',en,unknown,#111111,#111111,3,0.527471477888
 'Jiri Prochazka',en,unknown,#111111,#111111,3,0.525660578950
@@ -12,7 +12,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Ronda Rousey',en,unknown,#111111,#111111,1,0.518792956743
 'Eugene Bareman',en,unknown,#111111,#111111,3,0.518417649271
 'Ian Machado Garry',en,unknown,#111111,#111111,3,0.515463906734
-'Kevin Vallejos',en,unknown,#111111,#111111,3,0.514143651829
+'Kevin Vallejos',en,unknown,#111111,#111111,3,0.514751386286
 'Donald Trump',en,USA,#18e8e8,#18e8e8,3,0.511614607386
 'Teddy Riner',en,unknown,#111111,#111111,2,0.509970087978
 'Bill Kaulitz',en,unknown,#111111,#111111,2,0.509122156717
@@ -22,11 +22,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Dana White',en,USA,#18e8e8,#18e8e8,3,0.506744416416
 'Israel Adesanya',en,unknown,#111111,#111111,3,0.504957481222
 'Dominique de Villepin',en,unknown,#111111,#111111,2,0.504056660170
+'Merab Dvalishvili',en,unknown,#111111,#111111,3,0.502410878593
 'Ciryl Gane',en,unknown,#111111,#111111,2,0.501732145906
 'Joe Rogan',en,unknown,#111111,#111111,3,0.501472112763
 'Alex Pereira',en,unknown,#111111,#111111,3,0.501269292571
 'Jacques Chirac',en,unknown,#111111,#111111,2,0.501216087929
-'Merab Dvalishvili',en,unknown,#111111,#111111,3,0.501144751956
 'Daniel Cormier',en,unknown,#111111,#111111,2,0.499800263485
 'Sean Strickland',en,unknown,#111111,#111111,3,0.499145203551
 'Navajo Stirling',en,unknown,#111111,#111111,3,0.498293696108
@@ -35,10 +35,10 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Todd Blanche',en,unknown,#111111,#111111,3,0.497136465414
 'Ilia Topuria',en,unknown,#111111,#111111,3,0.496778228811
 'Philippe Brun',en,unknown,#111111,#111111,2,0.496400140450
+'Umar Nurmagomedov',en,unknown,#111111,#111111,3,0.495822541283
 'Kash Patel',en,unknown,#111111,#111111,3,0.495624935477
 'Anthony ',en,Australien,#99aa33,#99aa33,3,0.495323211631
 'Kendall Jenner',en,unknown,#111111,#111111,3,0.495226292857
-'Umar Nurmagomedov',en,unknown,#111111,#111111,3,0.495176921490
 'Javier Bardem',en,unknown,#111111,#111111,3,0.494771227508
 'Chris Cuomo',en,unknown,#111111,#111111,3,0.494623456193
 'RFK Jr',en,USA,#18e8e8,#18e8e8,3,0.494438821524
@@ -237,13 +237,13 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Usman Nurmagomedov',en,unknown,#111111,#111111,3,0.467648903627
 'Greta Thunberg',en,Schweden,#77ff55,#77ff55,2,0.467593976544
 'Dolly Parton',en,unknown,#111111,#111111,2,0.467256004937
+'Petr Yan',en,unknown,#111111,#111111,3,0.466973488712
 'Peter Howitt',en,USA,#18e8e8,#18e8e8,3,0.466940499337
 'Larry David',en,unknown,#111111,#111111,3,0.466898537555
 'Will Ferrell',en,unknown,#111111,#111111,3,0.466775847344
 'Nassourdine Imavov',en,unknown,#111111,#111111,3,0.466440846868
 'Markwayne Mullin',en,unknown,#111111,#111111,3,0.466333864023
 'Adam Mockler',en,unknown,#111111,#111111,2,0.466323580249
-'Petr Yan',en,unknown,#111111,#111111,3,0.466270235181
 'Omar Yaghi',en,Jordanien,#335599,#335599,3,0.466002667561
 'Taylor Swift',en,USA,#18e8e8,#18e8e8,3,0.465882133089
 'Tucker Carlson',en,USA,#18e8e8,#18e8e8,3,0.465549734674
