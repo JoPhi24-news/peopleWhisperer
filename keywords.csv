@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Aljamain Sterling',en,unknown,#111111,#111111,2,0.551733194594
 'Kayla Harrison',en,unknown,#111111,#111111,3,0.528266024133
 'Yaroslav Amosov',en,unknown,#111111,#111111,3,0.527471477888
 'Jiri Prochazka',en,unknown,#111111,#111111,3,0.525660578950
@@ -20,8 +19,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Robert Pattinson',en,unknown,#111111,#111111,2,0.507868630233
 'Dana White',en,USA,#18e8e8,#18e8e8,3,0.506744416416
 'Dominique de Villepin',en,unknown,#111111,#111111,2,0.504056660170
+'Joe Rogan',en,unknown,#111111,#111111,3,0.503367447874
 'Merab Dvalishvili',en,unknown,#111111,#111111,3,0.502410878593
-'Joe Rogan',en,unknown,#111111,#111111,3,0.502105155076
 'Ciryl Gane',en,unknown,#111111,#111111,2,0.501732145906
 'Alex Pereira',en,unknown,#111111,#111111,3,0.501269292571
 'Jacques Chirac',en,unknown,#111111,#111111,2,0.501216087929
@@ -91,6 +90,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Delcy Rodriguez',en,unknown,#111111,#111111,3,0.488915648455
 'Marco Rubio',en,USA,#18e8e8,#18e8e8,3,0.488894871847
 'Michele Singer Reiner',en,unknown,#111111,#111111,3,0.488832212637
+'Aljamain Sterling',en,unknown,#111111,#111111,2,0.487836375405
 'James Gunn',en,USA,#18e8e8,#18e8e8,3,0.487604663132
 'Mark Ruffalo',en,unknown,#111111,#111111,3,0.487270579616
 'Savannah Guthrie',en,unknown,#111111,#111111,3,0.487204888647
