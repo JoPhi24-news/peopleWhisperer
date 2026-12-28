@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Kayla Harrison',en,unknown,#111111,#111111,3,0.526703993240
 'Jiri Prochazka',en,unknown,#111111,#111111,3,0.525660578950
 'Chris Weidman',en,unknown,#111111,#111111,1,0.524206951141
 'Josh Hokit',en,unknown,#111111,#111111,3,0.520515189935
@@ -365,6 +364,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Howard Stern',en,USA,#18e8e8,#18e8e8,3,0.448042575686
 'Ali Larijani',en,unknown,#111111,#111111,3,0.447912264331
 'Matty Healy',en,UK,#e838e8,#e838e8,3,0.447767584010
+'Kayla Harrison',en,unknown,#111111,#111111,2,0.447698979254
 'Joaquim Valente',en,USA,#18e8e8,#18e8e8,2,0.447606283145
 'Isaac Herzog',en,unknown,#111111,#111111,3,0.447282552956
 'Khabib Nurmagomedov',en,unknown,#111111,#111111,2,0.447265901338
