@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Chris Weidman',en,unknown,#111111,#111111,1,0.524206951141
 'Josh Hokit',en,unknown,#111111,#111111,3,0.521704051349
 'Ronda Rousey',en,unknown,#111111,#111111,1,0.518792956743
 'Eugene Bareman',en,unknown,#111111,#111111,3,0.518417649271
@@ -367,6 +366,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Gavin Newsom',en,USA,#18e8e8,#18e8e8,3,0.448152054088
 'Howard Stern',en,USA,#18e8e8,#18e8e8,3,0.448042575686
 'Ali Larijani',en,unknown,#111111,#111111,3,0.447912264331
+'Chris Weidman',en,unknown,#111111,#111111,1,0.447826133470
 'Matty Healy',en,UK,#e838e8,#e838e8,3,0.447767584010
 'Kayla Harrison',en,unknown,#111111,#111111,2,0.447698979254
 'Joaquim Valente',en,USA,#18e8e8,#18e8e8,2,0.447606283145
