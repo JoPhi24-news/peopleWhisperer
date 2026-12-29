@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Juan Archuleta',en,unknown,#111111,#111111,2,0.603536634708
 'Chris Weidman',en,unknown,#111111,#111111,1,0.524206951141
 'Josh Hokit',en,unknown,#111111,#111111,3,0.521704051349
 'Ronda Rousey',en,unknown,#111111,#111111,1,0.518792956743
@@ -9,6 +8,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Kevin Vallejos',en,unknown,#111111,#111111,3,0.514751386286
 'Israel Adesanya',en,unknown,#111111,#111111,3,0.514218497855
 'Chael Sonnen',en,unknown,#111111,#111111,1,0.513775308690
+'Juan Archuleta',en,unknown,#111111,#111111,1,0.513006379502
 'Donald Trump',en,USA,#18e8e8,#18e8e8,3,0.512227390533
 'Ian Garry',en,unknown,#111111,#111111,2,0.512205903645
 'Dana White',en,USA,#18e8e8,#18e8e8,3,0.510460871908
