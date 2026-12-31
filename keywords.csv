@@ -1,6 +1,6 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Josh Hokit',en,unknown,#111111,#111111,3,0.622045081691
-'Dana White',en,USA,#18e8e8,#18e8e8,3,0.530124035539
+'Josh Hokit',en,unknown,#111111,#111111,3,0.542781598528
+'Dana White',en,USA,#18e8e8,#18e8e8,3,0.530699923664
 'Ronda Rousey',en,unknown,#111111,#111111,1,0.518792956743
 'Eugene Bareman',en,unknown,#111111,#111111,3,0.518417649271
 'Alex Pereira',en,unknown,#111111,#111111,3,0.517935587097
@@ -363,6 +363,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Ed Gallrein',en,unknown,#111111,#111111,3,0.448659510195
 'Sven Schulze',en,unknown,#111111,#111111,3,0.448378188585
 'Eric Trump',en,USA,#18e8e8,#18e8e8,3,0.448296063105
+'Jon Jones',en,USA,#18e8e8,#18e8e8,2,0.448158550839
 'Gavin Newsom',en,USA,#18e8e8,#18e8e8,3,0.448152054088
 'Howard Stern',en,USA,#18e8e8,#18e8e8,3,0.448042575686
 'Ali Larijani',en,unknown,#111111,#111111,3,0.447912264331
@@ -370,7 +371,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Matty Healy',en,UK,#e838e8,#e838e8,3,0.447767584010
 'Kayla Harrison',en,unknown,#111111,#111111,2,0.447698979254
 'Joaquim Valente',en,USA,#18e8e8,#18e8e8,2,0.447606283145
-'Jon Jones',en,USA,#18e8e8,#18e8e8,2,0.447417975483
 'Isaac Herzog',en,unknown,#111111,#111111,3,0.447282552956
 'Khabib Nurmagomedov',en,unknown,#111111,#111111,2,0.447265901338
 'Keith Kellogg',en,USA,#18e8e8,#18e8e8,3,0.447077006330
