@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Josh Hokit',en,unknown,#111111,#111111,3,0.542781598528
 'Dana White',en,USA,#18e8e8,#18e8e8,3,0.530699923664
 'Ronda Rousey',en,unknown,#111111,#111111,1,0.518792956743
 'Eugene Bareman',en,unknown,#111111,#111111,3,0.518417649271
@@ -247,6 +246,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Nassourdine Imavov',en,unknown,#111111,#111111,3,0.466440846868
 'Markwayne Mullin',en,unknown,#111111,#111111,3,0.466333864023
 'Adam Mockler',en,unknown,#111111,#111111,2,0.466323580249
+'Josh Hokit',en,unknown,#111111,#111111,3,0.466316773749
 'Omar Yaghi',en,Jordanien,#335599,#335599,3,0.466002667561
 'Taylor Swift',en,USA,#18e8e8,#18e8e8,3,0.465882133089
 'Tucker Carlson',en,USA,#18e8e8,#18e8e8,3,0.465549734674
