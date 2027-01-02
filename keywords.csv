@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Dana White',en,USA,#18e8e8,#18e8e8,3,0.533326977387
 'Ian Machado Garry',en,unknown,#111111,#111111,3,0.520271035962
 'Ronda Rousey',en,unknown,#111111,#111111,1,0.518792956743
 'Eugene Bareman',en,unknown,#111111,#111111,3,0.518417649271
@@ -8,7 +7,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Kevin Vallejos',en,unknown,#111111,#111111,3,0.514751386286
 'Chael Sonnen',en,unknown,#111111,#111111,1,0.514383778358
 'Israel Adesanya',en,unknown,#111111,#111111,3,0.514218497855
-'Donald Trump',en,USA,#18e8e8,#18e8e8,3,0.513449289045
+'Donald Trump',en,USA,#18e8e8,#18e8e8,3,0.514058409479
 'Juan Archuleta',en,unknown,#111111,#111111,1,0.513006379502
 'Ian Garry',en,unknown,#111111,#111111,2,0.512205903645
 'Teddy Riner',en,unknown,#111111,#111111,2,0.509970087978
@@ -29,7 +28,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Sean Strickland',en,unknown,#111111,#111111,3,0.499782895012
 'Jake Paul',en,USA,#18e8e8,#18e8e8,3,0.499554908336
 'Shara Magomedov',en,unknown,#111111,#111111,3,0.498754404177
-'Anthony ',en,Australien,#99aa33,#99aa33,3,0.497896796377
+'Anthony ',en,Australien,#99aa33,#99aa33,3,0.498536982138
 'Jimmy Kimmel',en,USA,#18e8e8,#18e8e8,3,0.497567021085
 'Todd Blanche',en,unknown,#111111,#111111,3,0.497136465414
 'Ilia Topuria',en,unknown,#111111,#111111,3,0.496778228811
@@ -49,11 +48,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Tom Homan',en,unknown,#111111,#111111,3,0.493854106727
 'Gable Steveson',en,unknown,#111111,#111111,3,0.493752930588
 'Leslie Wexner',en,unknown,#111111,#111111,3,0.493684192233
+'Charles Oliveira',en,unknown,#111111,#111111,3,0.493615058429
 'Christian Bale',en,unknown,#111111,#111111,3,0.493379731078
 'Mark Levin',en,unknown,#111111,#111111,3,0.493160161250
 'Rob Reiner',en,unknown,#111111,#111111,3,0.493068732681
 'Andy Burnham',en,unknown,#111111,#111111,3,0.493030921332
-'Charles Oliveira',en,unknown,#111111,#111111,3,0.492965019948
 'Amanda Nunes',en,unknown,#111111,#111111,2,0.492717590508
 'Meghan Markle',en,UK,#e838e8,#e838e8,3,0.492605115943
 'Ben Shapiro',en,unknown,#111111,#111111,3,0.492408180170
@@ -75,13 +74,13 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Dricus Du Plessis',en,unknown,#111111,#111111,2,0.490862516094
 'Swan Song',en,unknown,#111111,#111111,3,0.490761314292
 'Mark Twain',en,unknown,#111111,#111111,3,0.490715845452
+'Bari Weiss',en,unknown,#111111,#111111,3,0.490412424885
 'Travis Kelce',en,USA,#18e8e8,#18e8e8,3,0.490382300233
 'Jon Anik',en,unknown,#111111,#111111,1,0.490269972640
 'Viktor Orban',en,unknown,#111111,#111111,2,0.490122426706
 'Anne Hathaway',en,USA,#18e8e8,#18e8e8,3,0.490058869337
 'Cheryl Hines',en,USA,#18e8e8,#18e8e8,3,0.490015636867
 'Léa Salamé',en,unknown,#111111,#111111,1,0.489998206091
-'Bari Weiss',en,unknown,#111111,#111111,3,0.489755976944
 'Magomed Ankalaev',en,unknown,#111111,#111111,3,0.489721606371
 'Paul McCartney',en,unknown,#111111,#111111,3,0.489327296451
 'Jen Psaki',en,unknown,#111111,#111111,3,0.489174052555
@@ -96,9 +95,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Mark Ruffalo',en,unknown,#111111,#111111,3,0.487270579616
 'Savannah Guthrie',en,unknown,#111111,#111111,3,0.487204888647
 'Charlie Kirk',en,USA,#18e8e8,#18e8e8,3,0.487044394560
+'Dana White',en,USA,#18e8e8,#18e8e8,3,0.487019578843
 'Mike Johnson',en,USA,#18e8e8,#18e8e8,3,0.487017452999
 'James Talarico',en,unknown,#111111,#111111,2,0.486951352790
 'Steve Bannon',en,unknown,#111111,#111111,3,0.486709120235
+'Eddie Hearn',en,UK,#e838e8,#e838e8,3,0.486597160371
 'Stephen Miller',en,unknown,#111111,#111111,3,0.486479620040
 'Movsar Evloev',en,unknown,#111111,#111111,3,0.486332326279
 'Jim Himes',en,unknown,#111111,#111111,3,0.486188023248
@@ -108,9 +109,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Alex Pretti',en,unknown,#111111,#111111,3,0.485590182211
 'Jeffrey Epstein',en,USA,#18e8e8,#18e8e8,3,0.485517334083
 'Tom Cruise',en,unknown,#111111,#111111,3,0.485475073904
-'Eddie Hearn',en,UK,#e838e8,#e838e8,3,0.485267670614
+'Max Holloway',en,unknown,#111111,#111111,3,0.485372255571
 'Chappell Roan',en,unknown,#111111,#111111,3,0.484949780014
-'Max Holloway',en,unknown,#111111,#111111,3,0.484705725022
 'Natalie Harp',en,unknown,#111111,#111111,3,0.484701381114
 'Paddy Pimblett',en,unknown,#111111,#111111,3,0.484534346130
 'Romy Reiner',en,unknown,#111111,#111111,2,0.484504126457
@@ -238,11 +238,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Petr Yan',en,unknown,#111111,#111111,3,0.467675344691
 'Usman Nurmagomedov',en,unknown,#111111,#111111,3,0.467648903627
 'Greta Thunberg',en,Schweden,#77ff55,#77ff55,2,0.467593976544
+'Diego Lopes',en,unknown,#111111,#111111,3,0.467555052958
 'Dolly Parton',en,unknown,#111111,#111111,2,0.467256004937
 'Josh Hokit',en,unknown,#111111,#111111,3,0.467019934806
 'Peter Howitt',en,USA,#18e8e8,#18e8e8,3,0.466940499337
 'Larry David',en,unknown,#111111,#111111,3,0.466898537555
-'Diego Lopes',en,unknown,#111111,#111111,3,0.466852957428
 'Will Ferrell',en,unknown,#111111,#111111,3,0.466775847344
 'Nassourdine Imavov',en,unknown,#111111,#111111,3,0.466440846868
 'Markwayne Mullin',en,unknown,#111111,#111111,3,0.466333864023
@@ -585,13 +585,13 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Steve Wozniak',en,USA,#18e8e8,#18e8e8,2,0.415638761227
 'Vivek Ramaswamy',en,USA,#18e8e8,#18e8e8,3,0.415008952288
 'Lady Di',en,UK,#e838e8,#e838e8,2,0.415004619706
+'Tyson Fury',en,UK,#e838e8,#e838e8,3,0.414990501762
 'Reed Richards',en,USA,#18e8e8,#18e8e8,3,0.414813802932
 'Laurent Berger',en,Frankreich,#e8e808,#e8e808,1,0.414454553945
 'Bill Belichick',en,USA,#18e8e8,#18e8e8,3,0.413888352274
 'Indiana Jones',en,USA,#18e8e8,#18e8e8,3,0.413875531889
 'Charlize Theron',en,Südafrika,#cc4488,#cc4488,2,0.413805974670
 'Tom Hanks',en,USA,#18e8e8,#18e8e8,3,0.413399550036
-'Tyson Fury',en,UK,#e838e8,#e838e8,3,0.413378145014
 'Kim Jong Un',en,NordKorea,#e85858,#e85858,3,0.413224317532
 'Colin Farrell',en,Irland,#3377bb,#3377bb,3,0.412841691339
 'Michelle Williams',en,USA,#18e8e8,#18e8e8,3,0.412798931051
